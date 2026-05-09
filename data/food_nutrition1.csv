@@ -1,0 +1,1006 @@
+food_id,food_name,category,calories,protein_g,carbs_g,fat_g,fiber_g,sugar_g,serving_size
+1,Croissant,Grains & Cereals,222,4.5,25.0,11.6,1.4,5.8,1 croissant
+2,Coconut (fresh),Fruits,276,2.6,11.7,26.3,7.0,4.9,1 cup
+3,Turkey Burger,Prepared Meals,335,26.8,26.8,13.4,1.9,5.7,1 burger
+4,Coconut Water,Beverages,47,1.7,9.2,0.5,2.7,6.1,1 cup
+5,Grilled Fish Tacos,Prepared Meals,292,20.7,28.2,11.3,3.8,2.8,2 tacos
+6,Granola Bar,Snacks & Sweets,190,3.0,28.9,7.0,2.0,12.0,1 bar
+7,Milk Chocolate,Snacks & Sweets,142,1.3,15.8,8.1,0.9,13.9,1 oz
+8,Omelette (veggie),Prepared Meals,230,15.7,5.2,16.7,1.0,3.1,1 omelette
+9,Whey Protein Powder,Protein Foods,120,24.0,3.0,1.0,0.0,1.0,1 scoop
+10,Coconut Milk,Dairy & Alternatives,546,5.4,12.9,56.4,5.2,7.9,1 cup
+11,Brussels Sprouts,Vegetables,57,4.1,11.2,0.8,4.2,3.1,1 cup
+12,Duck Breast,Protein Foods,186,22.3,0.0,10.2,0.0,0.0,100g
+13,Pear,Fruits,101,0.7,27.0,0.2,5.5,17.0,1 medium
+14,Lentils (cooked),Protein Foods,221,17.3,38.5,0.8,15.0,3.8,1 cup
+15,Cranberry Juice,Beverages,113,1.0,30.2,0.3,0.3,30.2,1 cup
+16,Lychee,Fruits,68,0.9,17.2,0.4,1.4,16.1,1 cup
+17,Sweet Potato,Vegetables,109,2.4,25.3,0.1,4.0,7.4,1 medium
+18,Grilled Chicken Salad,Prepared Meals,326,32.6,14.0,16.8,3.7,4.7,1 serving
+19,Sesame Seeds,Nuts & Seeds,171,5.1,7.5,15.0,3.5,0.0,1 oz
+20,Green Tea,Beverages,2,0.0,0.0,0.0,0.0,0.0,1 cup
+21,Mediterranean Plate,Prepared Meals,376,17.8,34.6,19.8,7.9,4.9,1 plate
+22,Tomato,Vegetables,22,1.1,5.1,0.2,1.5,3.0,1 medium
+23,Blueberries,Fruits,87,1.1,21.8,0.5,3.7,15.6,1 cup
+24,Swiss Cheese,Dairy & Alternatives,100,7.4,1.4,7.2,0.0,0.9,1 oz
+25,Black Coffee,Beverages,2,0.3,0.0,0.0,0.0,0.0,1 cup
+26,Cream Cheese,Dairy & Alternatives,102,1.8,1.7,10.1,0.0,1.0,1 oz
+27,Whole Milk,Dairy & Alternatives,146,7.8,11.8,7.8,0.0,11.8,1 cup
+28,Crab Meat,Protein Foods,102,19.9,0.0,1.6,0.0,0.0,100g
+29,Sunflower Seeds,Nuts & Seeds,172,5.7,7.3,14.6,3.3,1.0,1 oz
+30,Eggs (whole),Protein Foods,77,6.0,0.6,5.3,0.0,0.0,1 large
+31,Orange,Fruits,60,1.2,14.5,0.2,3.0,11.6,1 medium
+32,Hot Chocolate,Beverages,191,9.0,27.1,6.0,1.0,18.1,1 cup
+33,Lettuce (romaine),Vegetables,8,0.6,1.9,0.1,1.0,1.0,1 cup
+34,Pecans,Nuts & Seeds,204,2.7,4.2,20.8,2.8,1.0,1 oz
+35,Kale,Vegetables,33,2.9,6.0,0.6,1.3,2.0,1 cup
+36,Beef Burrito,Prepared Meals,479,23.4,53.2,19.2,5.3,4.3,1 burrito
+37,Egg Whites,Protein Foods,16,3.5,0.2,0.1,0.0,0.0,1 large
+38,Lime,Fruits,21,0.5,7.2,0.1,2.0,1.0,1 fruit
+39,Chicken Quesadilla,Prepared Meals,477,24.9,37.8,23.9,2.0,3.0,1 quesadilla
+40,Chickpeas (cooked),Protein Foods,286,16.0,47.9,4.5,13.3,8.5,1 cup
+41,Plum,Fruits,48,0.7,11.5,0.3,1.5,10.5,1 medium
+42,Grapefruit,Fruits,53,1.0,13.2,0.2,2.0,8.1,1/2 fruit
+43,Potato Chips,Snacks & Sweets,161,2.1,15.9,10.6,1.4,0.0,1 oz
+44,Barley (cooked),Grains & Cereals,200,3.7,45.6,0.7,6.2,0.0,1 cup
+45,Popcorn (air-popped),Snacks & Sweets,33,1.1,6.4,0.4,1.3,0.0,1 cup
+46,Caesar Salad,Prepared Meals,398,27.6,18.4,24.5,3.1,3.1,1 serving
+47,Chicken Breast (grilled),Protein Foods,157,29.6,0.0,3.4,0.0,0.0,100g
+48,Almond Butter,Snacks & Sweets,189,6.7,5.8,17.3,3.2,1.9,2 tbsp
+49,Hemp Seeds,Nuts & Seeds,153,8.8,2.4,13.5,1.1,0.0,1 oz
+50,Whole Wheat Pasta,Grains & Cereals,176,7.6,37.3,0.8,6.4,1.0,1 cup
+51,Flour Tortilla,Grains & Cereals,137,3.5,23.5,3.3,1.4,1.0,1 tortilla
+52,Protein Bowl,Prepared Meals,393,32.7,37.4,13.1,5.6,3.7,1 bowl
+53,Oatmeal,Grains & Cereals,148,5.2,26.0,2.5,3.9,1.0,1 cup
+54,Hummus,Snacks & Sweets,176,8.5,15.9,10.6,6.4,0.0,1/3 cup
+55,Peanut Butter,Snacks & Sweets,189,7.1,6.0,16.1,2.0,3.0,2 tbsp
+56,Chicken Stir-Fry,Prepared Meals,306,26.8,23.9,11.5,2.9,5.7,1 serving
+57,Garlic,Vegetables,4,0.2,0.9,0.0,0.1,0.0,1 clove
+58,Almonds,Nuts & Seeds,174,6.4,6.4,14.8,3.7,1.1,1 oz
+59,Protein Bar,Snacks & Sweets,187,18.7,20.5,6.5,2.8,5.6,1 bar
+60,Matcha Latte,Beverages,67,2.9,7.6,2.9,1.0,4.8,1 cup
+61,Eggplant,Vegetables,34,0.8,8.6,0.2,2.4,2.9,1 cup
+62,Zucchini,Vegetables,32,2.4,5.9,0.6,2.0,4.9,1 medium
+63,Milk (2%),Beverages,124,8.1,12.2,5.1,0.0,12.2,1 cup
+64,Quinoa (cooked),Grains & Cereals,210,7.7,36.9,3.4,4.9,1.9,1 cup
+65,Pistachios,Nuts & Seeds,150,5.7,7.6,12.3,2.7,1.9,1 oz
+66,Asparagus,Vegetables,28,3.2,5.3,0.2,2.9,3.2,6 spears
+67,Beet,Vegetables,56,2.1,12.5,0.2,3.7,8.7,1 medium
+68,Soy Milk,Dairy & Alternatives,82,7.2,4.1,4.1,0.5,1.0,1 cup
+69,Goat Cheese,Dairy & Alternatives,72,5.1,0.0,5.8,0.0,0.0,1 oz
+70,Celery,Vegetables,6,0.3,0.9,0.1,0.6,0.9,1 stalk
+71,Ricotta Cheese,Dairy & Alternatives,181,14.8,6.4,10.6,0.0,0.0,1/2 cup
+72,Lamb (lean),Protein Foods,241,23.4,0.0,15.9,0.0,0.0,100g
+73,Orange Juice,Beverages,116,1.8,27.0,0.5,0.5,21.8,1 cup
+74,Sushi Roll (California),Prepared Meals,258,9.1,38.4,7.1,3.0,9.1,6 pieces
+75,Bagel (plain),Grains & Cereals,238,9.7,46.6,1.5,1.9,4.9,1 bagel
+76,Brazil Nuts,Nuts & Seeds,197,4.3,3.7,20.2,2.2,1.1,1 oz
+77,Kombucha,Beverages,29,0.0,6.7,0.0,0.0,3.8,8 oz
+78,Skim Milk,Dairy & Alternatives,90,8.6,13.0,0.2,0.0,13.0,1 cup
+79,Mozzarella,Dairy & Alternatives,91,6.5,0.8,6.8,0.0,0.0,1 oz
+80,Banana,Fruits,97,1.2,24.9,0.4,2.9,12.9,1 medium
+81,Kiwi,Fruits,39,0.7,9.2,0.4,1.9,5.5,1 medium
+82,Cod Fish,Protein Foods,77,16.9,0.0,0.7,0.0,0.0,100g
+83,Corn Tortilla,Grains & Cereals,49,1.3,10.4,0.7,1.4,0.0,1 tortilla
+84,Corn (sweet),Vegetables,140,5.3,30.7,2.1,3.8,9.5,1 ear
+85,Black Beans (cooked),Protein Foods,230,15.2,41.6,0.9,15.2,1.0,1 cup
+86,Sardines,Protein Foods,212,25.5,0.0,11.2,0.0,0.0,100g
+87,Cantaloupe,Fruits,51,1.2,12.4,0.3,1.3,11.5,1 cup
+88,White Rice (cooked),Grains & Cereals,202,4.2,44.1,0.4,0.6,0.0,1 cup
+89,Bison (ground),Protein Foods,144,19.8,0.0,6.9,0.0,0.0,100g
+90,Macadamia Nuts,Nuts & Seeds,205,2.2,4.0,21.1,2.4,1.0,1 oz
+91,Venison,Protein Foods,147,27.9,0.0,3.0,0.0,0.0,100g
+92,Greek Yogurt (plain),Protein Foods,96,16.2,5.7,0.7,0.0,3.8,170g
+93,Spinach (cooked),Vegetables,38,5.0,6.5,0.5,4.0,0.9,1 cup
+94,Cauliflower,Vegetables,29,2.3,5.4,0.3,2.3,2.2,1 cup
+95,Onion,Vegetables,45,1.2,10.3,0.1,2.0,5.2,1 medium
+96,Rye Bread,Grains & Cereals,79,2.6,14.3,1.1,1.8,1.0,1 slice
+97,Oat Milk,Dairy & Alternatives,113,2.8,15.0,4.7,1.9,6.6,1 cup
+98,Smoothie (berry),Beverages,204,3.9,36.9,4.8,3.9,27.2,12 oz
+99,Kidney Beans,Protein Foods,221,14.8,39.4,0.9,10.8,1.0,1 cup
+100,Whole Wheat Bread,Grains & Cereals,74,3.9,12.8,1.1,2.0,1.1,1 slice
+101,Chai Latte,Beverages,113,3.8,16.0,3.8,0.0,14.1,1 cup
+102,Tofu (firm),Protein Foods,138,16.3,2.9,8.6,1.9,1.0,1/2 block
+103,Mango,Fruits,102,1.4,25.7,0.6,2.7,23.7,1 cup
+104,Feta Cheese,Dairy & Alternatives,75,4.0,1.2,6.0,0.0,1.0,1 oz
+105,Flax Seeds,Nuts & Seeds,146,5.0,7.8,11.7,7.4,0.0,1 oz
+106,Bell Pepper (red),Vegetables,48,1.6,9.3,0.4,3.2,6.2,1 medium
+107,Tuna (canned),Protein Foods,123,27.6,0.0,0.8,0.0,0.0,100g
+108,Pine Nuts,Nuts & Seeds,201,4.1,3.9,20.0,1.1,1.1,1 oz
+109,Brown Rice (cooked),Grains & Cereals,206,4.8,42.9,1.7,3.3,1.0,1 cup
+110,Cucumber,Vegetables,17,0.7,4.2,0.1,0.5,2.1,1 cup
+111,Salmon Rice Bowl,Prepared Meals,444,29.6,44.4,15.8,3.0,4.0,1 bowl
+112,Aloe Vera Juice,Beverages,34,0.3,8.6,0.1,0.0,7.7,8 oz
+113,Shrimp,Protein Foods,106,25.6,0.2,0.3,0.0,0.0,100g
+114,Watermelon,Fruits,45,0.9,11.9,0.2,0.6,8.9,1 cup
+115,Lemonade,Beverages,98,0.2,25.7,0.1,0.2,24.8,1 cup
+116,Trail Mix,Snacks & Sweets,163,4.7,14.9,10.2,1.9,8.4,1/4 cup
+117,Peach,Fruits,56,1.3,13.4,0.4,2.2,12.4,1 medium
+118,Buckwheat (cooked),Grains & Cereals,162,6.0,35.5,1.0,4.7,2.1,1 cup
+119,Grapes,Fruits,97,1.0,25.2,0.2,1.3,21.5,1 cup
+120,Lemon,Fruits,18,0.6,5.2,0.2,1.7,1.0,1 fruit
+121,Crackers (whole wheat),Snacks & Sweets,111,2.8,18.8,2.8,2.7,2.8,6 crackers
+122,Kefir,Dairy & Alternatives,112,6.4,12.9,2.7,0.0,12.9,1 cup
+123,Cashews,Nuts & Seeds,160,5.3,9.2,12.3,0.9,2.0,1 oz
+124,Millet (cooked),Grains & Cereals,218,6.4,43.2,1.8,2.4,0.0,1 cup
+125,Cornflakes,Grains & Cereals,103,1.9,24.5,0.2,0.7,3.1,1 cup
+126,Turkey Breast,Protein Foods,138,30.7,0.0,0.7,0.0,0.0,100g
+127,Pineapple,Fruits,87,1.0,23.4,0.2,2.4,17.0,1 cup
+128,Dark Chocolate (70%),Snacks & Sweets,165,2.1,12.6,11.6,3.0,6.8,1 oz
+129,Tempeh,Protein Foods,195,20.2,8.1,11.1,0.0,0.0,100g
+130,Energy Ball (date),Snacks & Sweets,94,2.0,13.8,4.0,1.5,9.9,1 ball
+131,Pomegranate,Fruits,85,1.7,19.5,1.2,3.6,14.3,1/2 fruit
+132,Pasta (cooked),Grains & Cereals,224,8.2,43.8,1.3,2.5,1.0,1 cup
+133,Pork Tenderloin,Protein Foods,141,25.6,0.0,3.4,0.0,0.0,100g
+134,Chicken Noodle Soup,Prepared Meals,167,11.5,19.1,4.8,1.0,2.9,1 bowl
+135,Peas (green),Vegetables,119,8.7,21.3,0.6,8.9,8.1,1 cup
+136,Apple Juice,Beverages,109,0.3,26.7,0.3,0.5,22.9,1 cup
+137,Veggie Wrap,Prepared Meals,296,10.6,40.2,10.6,6.3,4.2,1 wrap
+138,"Beef (lean, grilled)",Protein Foods,243,25.2,0.0,14.6,0.0,0.0,100g
+139,Walnuts,Nuts & Seeds,179,4.2,3.9,17.9,1.8,1.0,1 oz
+140,Cornbread,Grains & Cereals,160,4.0,25.9,4.3,1.3,5.6,1 piece
+141,Parmesan,Dairy & Alternatives,116,10.6,1.0,7.7,0.0,0.0,1 oz
+142,Apple,Fruits,97,0.5,25.6,0.3,4.5,19.4,1 medium
+143,Cheddar Cheese,Dairy & Alternatives,114,7.0,0.4,9.3,0.0,0.0,1 oz
+144,Protein Shake,Beverages,173,27.0,8.6,3.2,1.1,4.3,12 oz
+145,Pancakes,Prepared Meals,367,8.4,57.7,10.5,2.1,15.7,3 pancakes
+146,Butter,Dairy & Alternatives,105,0.1,0.0,12.3,0.0,0.0,1 tbsp
+147,White Bread,Grains & Cereals,69,2.0,13.3,0.8,0.6,1.0,1 slice
+148,Pumpkin Seeds,Nuts & Seeds,152,7.0,5.0,13.1,1.7,0.0,1 oz
+149,Chia Seeds,Nuts & Seeds,126,4.0,11.0,7.9,9.8,0.0,1 oz
+150,Almond Milk,Dairy & Alternatives,29,1.0,1.0,2.4,0.5,0.0,1 cup
+151,Mushrooms,Vegetables,14,2.1,1.9,0.2,0.7,1.0,1 cup
+152,Granola,Grains & Cereals,508,11.0,69.0,21.6,5.7,23.7,1 cup
+153,Guava,Fruits,35,1.3,7.6,0.5,2.8,4.7,1 fruit
+154,Strawberries,Fruits,47,1.0,11.5,0.5,2.9,6.7,1 cup
+155,Rice Cakes,Snacks & Sweets,36,0.7,7.3,0.3,0.4,0.0,1 cake
+156,Cherry,Fruits,80,1.4,20.3,0.3,2.7,16.6,1 cup
+157,Overnight Oats,Prepared Meals,266,9.5,39.9,7.6,5.7,11.4,1 serving
+158,Honey,Snacks & Sweets,64,0.1,16.9,0.0,0.0,16.9,1 tbsp
+159,Ice Cream (vanilla),Dairy & Alternatives,130,2.2,15.2,6.9,0.0,13.3,1/2 cup
+160,Apricot,Fruits,16,0.5,3.7,0.1,0.6,2.8,1 fruit
+161,Pasta Primavera,Prepared Meals,406,12.8,58.8,12.8,5.3,6.4,1 serving
+162,Peanuts,Nuts & Seeds,164,7.1,5.1,14.2,2.4,1.0,1 oz
+163,Salmon (baked),Protein Foods,223,21.4,0.0,13.9,0.0,0.0,100g
+164,Radish,Vegetables,18,0.7,3.7,0.1,1.8,1.9,1 cup
+165,Yogurt (plain),Dairy & Alternatives,99,5.0,13.9,2.6,0.0,13.9,6 oz
+166,Green Beans,Vegetables,31,1.8,7.1,0.1,2.7,3.0,1 cup
+167,Frozen Yogurt,Dairy & Alternatives,122,3.2,23.5,1.6,0.0,18.1,1/2 cup
+168,Pretzels,Snacks & Sweets,113,2.7,24.0,0.7,0.9,1.0,1 oz
+169,Artichoke,Vegetables,61,4.3,13.3,0.2,7.0,1.0,1 medium
+170,Cabbage,Vegetables,22,1.3,4.9,0.1,2.2,2.9,1 cup
+171,Couscous,Grains & Cereals,181,6.2,37.1,0.3,2.3,0.0,1 cup
+172,Carrot,Vegetables,23,0.6,5.6,0.1,1.6,2.8,1 medium
+173,Cottage Cheese,Protein Foods,176,30.2,6.5,2.5,0.0,6.5,1 cup
+174,Sour Cream,Dairy & Alternatives,23,0.3,0.5,2.4,0.0,0.0,1 tbsp
+175,Avocado,Fruits,242,3.0,13.1,22.2,10.1,1.0,1 whole
+176,Broccoli,Vegetables,54,3.6,10.7,0.6,5.0,1.9,1 cup
+177,Tuna Sandwich,Prepared Meals,363,22.4,33.5,14.9,2.8,4.7,1 sandwich
+178,Veggie Soup,Prepared Meals,123,5.1,18.5,3.1,4.1,6.2,1 bowl
+179,Fried Rice,Prepared Meals,339,10.0,44.8,13.9,2.0,3.0,1 cup
+180,Papaya,Fruits,52,0.9,13.3,0.2,2.4,7.6,1 cup
+181,Poha,Grains & Cereals,180,3.5,38.0,1.5,2.5,1.0,1 bowl
+182,Masala Dosa,Prepared Meals,350,8.0,55.0,10.0,4.0,2.0,1 dosa
+183,Idli,Grains & Cereals,110,4.0,24.0,0.5,2.0,0.0,2 pieces
+184,Upma,Grains & Cereals,250,6.0,42.0,7.0,3.0,1.0,1 bowl
+185,Aloo Paratha,Prepared Meals,290,6.0,40.0,12.0,4.0,1.0,1 paratha
+186,Dal Makhani,Protein Foods,280,12.0,32.0,12.0,10.0,2.0,1 bowl
+187,Palak Paneer,Protein Foods,240,14.0,12.0,18.0,4.0,2.0,1 bowl
+188,Chana Masala,Protein Foods,210,10.0,30.0,6.0,8.0,2.0,1 bowl
+189,Roti / Chapati,Grains & Cereals,105,3.5,20.0,1.0,3.0,0.0,1 roti
+190,Jeera Rice,Grains & Cereals,220,4.0,45.0,2.0,1.0,0.0,1 cup
+191,Baingan Bharta,Vegetables,110,3.0,15.0,5.0,6.0,4.0,1 bowl
+192,Bhindi Masala,Vegetables,130,3.0,12.0,8.0,5.0,2.0,1 bowl
+193,Rajma,Protein Foods,260,14.0,42.0,4.0,12.0,2.0,1 bowl
+194,Mixed Veg Curry,Vegetables,150,4.0,20.0,6.0,5.0,3.0,1 bowl
+195,Chicken Tikka Masala,Protein Foods,380,28.0,14.0,24.0,3.0,4.0,1 bowl
+196,Butter Chicken,Protein Foods,420,26.0,16.0,28.0,2.0,5.0,1 bowl
+197,Fish Curry,Protein Foods,250,22.0,10.0,14.0,2.0,1.0,1 bowl
+198,Mutton Curry,Protein Foods,320,25.0,12.0,20.0,2.0,2.0,1 bowl
+199,Chicken Biryani,Prepared Meals,480,24.0,58.0,16.0,4.0,2.0,1 plate
+200,Samosa,Snacks & Sweets,260,4.0,32.0,14.0,3.0,1.0,1 piece
+201,Bhel Puri,Snacks & Sweets,140,3.0,28.0,2.0,4.0,4.0,1 plate
+202,Roasted Makhana,Snacks & Sweets,120,3.0,22.0,2.0,4.0,0.0,1 cup
+203,Dhokla,Snacks & Sweets,160,8.0,26.0,2.0,3.0,5.0,2 pieces
+204,Roasted Chana,Snacks & Sweets,110,6.0,18.0,2.0,5.0,1.0,1/4 cup
+205,Hard Apple Juice,Beverages,99,0.3,24.3,0.3,0.5,20.9,1 cup
+206,Whipped Granola Bar,Snacks & Sweets,206,3.3,31.4,7.6,2.2,13.0,1 bar
+207,Poached Tuna Sandwich,Prepared Meals,389,24.0,35.9,16.0,3.0,5.0,1 sandwich
+208,Fresh Chickpeas (cooked),Protein Foods,251,14.0,42.1,4.0,11.7,7.5,1 cup
+209,Soft Coconut Milk,Dairy & Alternatives,477,4.7,11.3,49.3,4.5,6.9,1 cup
+210,Zesty White Bread,Grains & Cereals,69,2.0,13.3,0.8,0.6,1.0,1 slice
+211,Moist Whole Milk,Dairy & Alternatives,126,6.7,10.1,6.7,0.0,10.1,1 cup
+212,Blended Shrimp,Protein Foods,94,22.8,0.2,0.3,0.0,0.0,100g
+213,Zesty Venison,Protein Foods,139,26.3,0.0,2.8,0.0,0.0,100g
+214,Crispy Carrot,Vegetables,23,0.6,5.6,0.1,1.6,2.8,1 medium
+215,Deluxe Butter,Dairy & Alternatives,101,0.1,0.0,11.8,0.0,0.0,1 tbsp
+216,Restaurant-style Ice Cream (vanilla),Dairy & Alternatives,116,2.0,13.5,6.1,0.0,11.8,1/2 cup
+217,Breaded Lemon,Fruits,16,0.5,4.6,0.2,1.5,0.9,1 fruit
+218,Extra Large Pasta (cooked),Grains & Cereals,223,8.2,43.6,1.3,2.5,1.0,1 cup
+219,Battered Whole Wheat Bread,Grains & Cereals,80,4.2,13.8,1.2,2.1,1.2,1 slice
+220,Poached Grilled Fish Tacos,Prepared Meals,291,20.6,28.1,11.3,3.8,2.8,2 tacos
+221,Street-style Brussels Sprouts,Vegetables,59,4.2,11.6,0.8,4.3,3.2,1 cup
+222,Diced Aloe Vera Juice,Beverages,33,0.3,8.5,0.1,0.0,7.6,8 oz
+223,Spicy Macadamia Nuts,Nuts & Seeds,211,2.3,4.1,21.8,2.5,1.0,1 oz
+224,Pureed Milk Chocolate,Snacks & Sweets,132,1.2,14.7,7.6,0.8,13.0,1 oz
+225,Flavorful Pork Tenderloin,Protein Foods,150,27.1,0.0,3.6,0.0,0.0,100g
+226,Smooth Almonds,Nuts & Seeds,192,7.1,7.1,16.3,4.1,1.2,1 oz
+227,Supreme Cantaloupe,Fruits,57,1.3,13.8,0.3,1.5,12.8,1 cup
+228,Diced Bhindi Masala,Vegetables,124,2.9,11.5,7.7,4.8,1.9,1 bowl
+229,Sweet Sushi Roll (California),Prepared Meals,295,10.4,44.0,8.1,3.4,10.4,6 pieces
+230,Glazed Veggie Wrap,Prepared Meals,271,9.7,36.8,9.7,5.8,3.8,1 wrap
+231,Hard Oatmeal,Grains & Cereals,146,5.1,25.7,2.5,3.9,1.0,1 cup
+232,High-protein Roasted Chana,Snacks & Sweets,107,5.8,17.5,1.9,4.9,1.0,1/4 cup
+233,Wet Masala Dosa,Prepared Meals,354,8.1,55.6,10.1,4.0,2.0,1 dosa
+234,Aromatic Tuna (canned),Protein Foods,127,28.6,0.0,0.8,0.0,0.0,100g
+235,Braised Green Tea,Beverages,2,0.0,0.0,0.0,0.0,0.0,1 cup
+236,Restaurant-style Cream Cheese,Dairy & Alternatives,103,1.8,1.7,10.2,0.0,1.0,1 oz
+237,Low-fat Chicken Tikka Masala,Protein Foods,351,25.9,12.9,22.2,2.8,3.7,1 bowl
+238,Double Protein Bar,Snacks & Sweets,161,16.1,17.6,5.6,2.4,4.8,1 bar
+239,Aromatic Coconut Milk,Dairy & Alternatives,500,4.9,11.8,51.6,4.8,7.2,1 cup
+240,Quarter Mutton Curry,Protein Foods,345,26.9,12.9,21.6,2.2,2.2,1 bowl
+241,Whipped Garlic,Vegetables,4,0.2,0.8,0.0,0.1,0.0,1 clove
+242,Stuffed Broccoli,Vegetables,47,3.1,9.2,0.5,4.3,1.6,1 cup
+243,Juicy Tempeh,Protein Foods,171,17.8,7.1,9.8,0.0,0.0,100g
+244,Stacked Peach,Fruits,62,1.4,14.7,0.4,2.4,13.6,1 medium
+245,Roasted Crab Meat,Protein Foods,105,20.5,0.0,1.7,0.0,0.0,100g
+246,Deluxe Kombucha,Beverages,31,0.0,7.2,0.0,0.0,4.1,8 oz
+247,Baked Protein Bar,Snacks & Sweets,159,15.9,17.5,5.5,2.4,4.8,1 bar
+248,Sweet Banana,Fruits,111,1.4,28.5,0.5,3.3,14.7,1 medium
+249,Braised Orange Juice,Beverages,127,2.0,29.6,0.5,0.5,23.9,1 cup
+250,Half Feta Cheese,Dairy & Alternatives,72,3.8,1.2,5.8,0.0,1.0,1 oz
+251,Flavorful Coconut Water,Beverages,44,1.6,8.6,0.5,2.5,5.7,1 cup
+252,Sliced Chana Masala,Protein Foods,240,11.4,34.3,6.9,9.2,2.3,1 bowl
+253,Layered Cream Cheese,Dairy & Alternatives,93,1.6,1.6,9.2,0.0,0.9,1 oz
+254,Smooth Lentils (cooked),Protein Foods,253,19.8,44.0,0.9,17.2,4.3,1 cup
+255,Juicy Orange Juice,Beverages,121,1.9,28.3,0.5,0.5,22.8,1 cup
+256,Steamed Plum,Fruits,53,0.8,12.6,0.3,1.6,11.5,1 medium
+257,Tangy Dhokla,Snacks & Sweets,145,7.2,23.5,1.8,2.7,4.5,2 pieces
+258,Fried Upma,Grains & Cereals,230,5.5,38.6,6.4,2.8,0.9,1 bowl
+259,Vegan Frozen Yogurt,Dairy & Alternatives,111,2.9,21.3,1.5,0.0,16.4,1/2 cup
+260,Gluten-free Egg Whites,Protein Foods,15,3.2,0.2,0.1,0.0,0.0,1 large
+261,Double Sushi Roll (California),Prepared Meals,271,9.6,40.3,7.5,3.1,9.6,6 pieces
+262,Fried Cottage Cheese,Protein Foods,183,31.5,6.8,2.6,0.0,6.8,1 cup
+263,Zesty Apricot,Fruits,16,0.5,3.6,0.1,0.6,2.7,1 fruit
+264,Classic Soy Milk,Dairy & Alternatives,92,8.0,4.6,4.6,0.6,1.1,1 cup
+265,Moist Roasted Makhana,Snacks & Sweets,136,3.4,24.9,2.3,4.5,0.0,1 cup
+266,Hard Aloe Vera Juice,Beverages,37,0.3,9.2,0.1,0.0,8.3,8 oz
+267,Low-fat Matcha Latte,Beverages,65,2.8,7.4,2.8,1.0,4.7,1 cup
+268,Fried Brown Rice (cooked),Grains & Cereals,180,4.2,37.6,1.5,2.9,0.9,1 cup
+269,Poached Overnight Oats,Prepared Meals,277,9.9,41.5,7.9,5.9,11.9,1 serving
+270,Supreme Bhindi Masala,Vegetables,147,3.4,13.6,9.1,5.7,2.3,1 bowl
+271,Filled Chicken Noodle Soup,Prepared Meals,168,11.6,19.3,4.8,1.0,2.9,1 bowl
+272,Pureed Palak Paneer,Protein Foods,224,13.1,11.2,16.8,3.7,1.9,1 bowl
+273,Rich Cantaloupe,Fruits,56,1.3,13.5,0.3,1.4,12.5,1 cup
+274,Mini Cream Cheese,Dairy & Alternatives,105,1.8,1.7,10.4,0.0,1.0,1 oz
+275,Street-style Walnuts,Nuts & Seeds,154,3.6,3.4,15.4,1.5,0.9,1 oz
+276,Layered Kale,Vegetables,36,3.2,6.6,0.7,1.4,2.2,1 cup
+277,Juicy Brussels Sprouts,Vegetables,55,3.9,10.7,0.8,4.0,3.0,1 cup
+278,Pureed Chai Latte,Beverages,126,4.2,17.9,4.2,0.0,15.7,1 cup
+279,Poached Avocado,Fruits,262,3.3,14.2,24.1,10.9,1.1,1 whole
+280,Quarter Chia Seeds,Nuts & Seeds,132,4.2,11.6,8.3,10.3,0.0,1 oz
+281,Folded Cherry,Fruits,91,1.6,23.1,0.3,3.1,18.9,1 cup
+282,Roasted Pork Tenderloin,Protein Foods,155,28.2,0.0,3.7,0.0,0.0,100g
+283,Rich Chai Latte,Beverages,126,4.3,17.9,4.3,0.0,15.8,1 cup
+284,Sweet Chicken Breast (grilled),Protein Foods,154,29.0,0.0,3.3,0.0,0.0,100g
+285,Layered Pretzels,Snacks & Sweets,120,2.9,25.5,0.7,1.0,1.1,1 oz
+286,Keto Chia Seeds,Nuts & Seeds,125,4.0,10.9,7.8,9.7,0.0,1 oz
+287,Spiced Sesame Seeds,Nuts & Seeds,192,5.7,8.4,16.8,3.9,0.0,1 oz
+288,Coated Corn (sweet),Vegetables,152,5.7,33.2,2.3,4.1,10.3,1 ear
+289,Roasted Lemonade,Beverages,90,0.2,23.7,0.1,0.2,22.9,1 cup
+290,Steamed Parmesan,Dairy & Alternatives,112,10.3,1.0,7.5,0.0,0.0,1 oz
+291,Whole Aloe Vera Juice,Beverages,29,0.3,7.4,0.1,0.0,6.6,8 oz
+292,Whipped Brussels Sprouts,Vegetables,52,3.7,10.1,0.7,3.8,2.8,1 cup
+293,Quarter Pear,Fruits,101,0.7,27.1,0.2,5.5,17.1,1 medium
+294,Filled Mutton Curry,Protein Foods,275,21.5,10.3,17.2,1.7,1.7,1 bowl
+295,Spicy Grapefruit,Fruits,53,1.0,13.2,0.2,2.0,8.1,1/2 fruit
+296,Chunky Papaya,Fruits,45,0.8,11.6,0.2,2.1,6.6,1 cup
+297,Vegan Plum,Fruits,45,0.7,10.7,0.3,1.4,9.8,1 medium
+298,Battered Salmon Rice Bowl,Prepared Meals,503,33.6,50.3,17.9,3.4,4.5,1 bowl
+299,Savory Shrimp,Protein Foods,92,22.3,0.2,0.3,0.0,0.0,100g
+300,Marinated Chicken Biryani,Prepared Meals,504,25.2,60.9,16.8,4.2,2.1,1 plate
+301,Scrambled Pistachios,Nuts & Seeds,172,6.5,8.7,14.1,3.1,2.2,1 oz
+302,Coddled Almonds,Nuts & Seeds,160,5.9,5.9,13.6,3.4,1.0,1 oz
+303,Rolled Pecans,Nuts & Seeds,219,2.9,4.5,22.3,3.0,1.1,1 oz
+304,Sweet Cod Fish,Protein Foods,78,17.1,0.0,0.7,0.0,0.0,100g
+305,Boiled Tuna (canned),Protein Foods,137,30.7,0.0,0.9,0.0,0.0,100g
+306,Tender Grilled Chicken Salad,Prepared Meals,319,31.9,13.7,16.4,3.6,4.6,1 serving
+307,Sous-vide Whole Wheat Pasta,Grains & Cereals,199,8.6,42.1,0.9,7.2,1.1,1 cup
+308,Seasoned Cucumber,Vegetables,15,0.6,3.7,0.1,0.4,1.9,1 cup
+309,Vegetarian Ricotta Cheese,Dairy & Alternatives,164,13.4,5.8,9.6,0.0,0.0,1/2 cup
+310,Sliced Chai Latte,Beverages,102,3.4,14.4,3.4,0.0,12.7,1 cup
+311,Keto Roti / Chapati,Grains & Cereals,98,3.3,18.7,0.9,2.8,0.0,1 roti
+312,Dry Energy Ball (date),Snacks & Sweets,90,1.9,13.2,3.8,1.4,9.5,1 ball
+313,Zesty Matcha Latte,Beverages,61,2.6,6.9,2.6,0.9,4.4,1 cup
+314,Sliced Spinach (cooked),Vegetables,39,5.1,6.6,0.5,4.1,0.9,1 cup
+315,Fried Protein Shake,Beverages,175,27.3,8.7,3.2,1.1,4.4,12 oz
+316,Aromatic Tuna Sandwich,Prepared Meals,413,25.5,38.2,17.0,3.2,5.4,1 sandwich
+317,Creamy Mediterranean Plate,Prepared Meals,337,16.0,31.0,17.8,7.1,4.4,1 plate
+318,Shirred Sardines,Protein Foods,238,28.6,0.0,12.6,0.0,0.0,100g
+319,Keto Sunflower Seeds,Nuts & Seeds,188,6.2,8.0,16.0,3.6,1.1,1 oz
+320,Crispy Swiss Cheese,Dairy & Alternatives,96,7.1,1.3,6.9,0.0,0.9,1 oz
+321,Scrambled Bhindi Masala,Vegetables,134,3.1,12.3,8.2,5.1,2.1,1 bowl
+322,Low-fat Lime,Fruits,19,0.5,6.6,0.1,1.8,0.9,1 fruit
+323,Seasoned Almonds,Nuts & Seeds,165,6.1,6.1,14.0,3.5,1.0,1 oz
+324,Classic Hummus,Snacks & Sweets,195,9.4,17.7,11.8,7.1,0.0,1/3 cup
+325,Spiced Protein Bar,Snacks & Sweets,212,21.2,23.3,7.4,3.2,6.4,1 bar
+326,Mashed Cabbage,Vegetables,21,1.2,4.6,0.1,2.1,2.7,1 cup
+327,Vegan Kombucha,Beverages,28,0.0,6.5,0.0,0.0,3.7,8 oz
+328,Boiled Energy Ball (date),Snacks & Sweets,103,2.2,15.2,4.4,1.7,10.9,1 ball
+329,Stuffed Masala Dosa,Prepared Meals,344,7.9,54.1,9.8,3.9,2.0,1 dosa
+330,Dry Venison,Protein Foods,156,29.6,0.0,3.2,0.0,0.0,100g
+331,Marinated Almond Butter,Snacks & Sweets,206,7.3,6.3,18.9,3.5,2.1,2 tbsp
+332,Wet Cashews,Nuts & Seeds,175,5.8,10.0,13.4,1.0,2.2,1 oz
+333,Coated Cottage Cheese,Protein Foods,192,32.9,7.1,2.7,0.0,7.1,1 cup
+334,Tender Chia Seeds,Nuts & Seeds,144,4.6,12.6,9.0,11.2,0.0,1 oz
+335,Crispy Goat Cheese,Dairy & Alternatives,62,4.4,0.0,5.0,0.0,0.0,1 oz
+336,Low-fat Chicken Biryani,Prepared Meals,506,25.3,61.1,16.9,4.2,2.1,1 plate
+337,Battered Tuna Sandwich,Prepared Meals,405,25.0,37.4,16.6,3.1,5.2,1 sandwich
+338,Low-fat Granola Bar,Snacks & Sweets,166,2.6,25.2,6.1,1.7,10.5,1 bar
+339,Gluten-free Pomegranate,Fruits,73,1.5,16.7,1.0,3.1,12.2,1/2 fruit
+340,Steamed Eggs (whole),Protein Foods,78,6.1,0.6,5.4,0.0,0.0,1 large
+341,Savory Grapefruit,Fruits,47,0.9,11.6,0.2,1.8,7.1,1/2 fruit
+342,Blanched Mango,Fruits,114,1.6,28.8,0.7,3.0,26.5,1 cup
+343,Moist Granola,Grains & Cereals,456,9.9,61.9,19.4,5.1,21.3,1 cup
+344,Spicy Millet (cooked),Grains & Cereals,218,6.4,43.2,1.8,2.4,0.0,1 cup
+345,Beaten Green Tea,Beverages,2,0.0,0.0,0.0,0.0,0.0,1 cup
+346,Layered Cucumber,Vegetables,18,0.8,4.6,0.1,0.5,2.3,1 cup
+347,Glazed Chicken Biryani,Prepared Meals,442,22.1,53.4,14.7,3.7,1.8,1 plate
+348,Keto Chia Seeds,Nuts & Seeds,135,4.3,11.8,8.5,10.5,0.0,1 oz
+349,Coated Honey,Snacks & Sweets,70,0.1,18.6,0.0,0.0,18.6,1 tbsp
+350,Coddled Protein Bar,Snacks & Sweets,176,17.6,19.3,6.1,2.6,5.3,1 bar
+351,Sweet Broccoli,Vegetables,59,3.9,11.7,0.7,5.5,2.1,1 cup
+352,Shirred Roti / Chapati,Grains & Cereals,91,3.0,17.4,0.9,2.6,0.0,1 roti
+353,Juicy Papaya,Fruits,60,1.0,15.3,0.2,2.8,8.7,1 cup
+354,Mixed Pineapple,Fruits,99,1.1,26.6,0.2,2.7,19.3,1 cup
+355,Sous-vide Swiss Cheese,Dairy & Alternatives,88,6.5,1.2,6.3,0.0,0.8,1 oz
+356,Fried Shrimp,Protein Foods,102,24.7,0.2,0.3,0.0,0.0,100g
+357,Half Venison,Protein Foods,151,28.6,0.0,3.1,0.0,0.0,100g
+358,Fresh Lemon,Fruits,15,0.5,4.4,0.2,1.5,0.9,1 fruit
+359,Spicy Cream Cheese,Dairy & Alternatives,94,1.7,1.6,9.3,0.0,0.9,1 oz
+360,Quarter Chicken Tikka Masala,Protein Foods,371,27.3,13.7,23.4,2.9,3.9,1 bowl
+361,Marinated Apple,Fruits,86,0.4,22.6,0.3,4.0,17.1,1 medium
+362,Homestyle Ricotta Cheese,Dairy & Alternatives,193,15.8,6.8,11.3,0.0,0.0,1/2 cup
+363,Stuffed Chicken Stir-Fry,Prepared Meals,334,29.3,26.1,12.6,3.2,6.2,1 serving
+364,Keto Chicken Stir-Fry,Prepared Meals,321,28.1,25.1,12.1,3.0,6.0,1 serving
+365,Boiled Rajma,Protein Foods,279,15.0,45.1,4.3,12.9,2.1,1 bowl
+366,Restaurant-style Milk (2%),Beverages,139,9.1,13.7,5.7,0.0,13.7,1 cup
+367,Simmered Cabbage,Vegetables,23,1.3,5.0,0.1,2.3,3.0,1 cup
+368,Spicy Grapefruit,Fruits,49,0.9,12.3,0.2,1.9,7.6,1/2 fruit
+369,Soft Mediterranean Plate,Prepared Meals,353,16.7,32.4,18.6,7.4,4.6,1 plate
+370,Parboiled Cantaloupe,Fruits,52,1.2,12.6,0.3,1.3,11.7,1 cup
+371,Chewy Lychee,Fruits,66,0.9,16.7,0.4,1.4,15.6,1 cup
+372,Half Asparagus,Vegetables,26,2.9,4.9,0.2,2.7,2.9,6 spears
+373,Fried Caesar Salad,Prepared Meals,424,29.4,19.6,26.1,3.3,3.3,1 serving
+374,Paleo Popcorn (air-popped),Snacks & Sweets,28,0.9,5.5,0.3,1.1,0.0,1 cup
+375,Poached Rice Cakes,Snacks & Sweets,33,0.6,6.7,0.3,0.4,0.0,1 cake
+376,Half Almond Butter,Snacks & Sweets,167,5.9,5.1,15.3,2.8,1.7,2 tbsp
+377,Layered White Bread,Grains & Cereals,73,2.1,14.1,0.8,0.6,1.1,1 slice
+378,Marinated Rajma,Protein Foods,295,15.9,47.7,4.5,13.6,2.3,1 bowl
+379,Steamed Cornflakes,Grains & Cereals,111,2.1,26.5,0.2,0.8,3.3,1 cup
+380,Roasted Chicken Biryani,Prepared Meals,521,26.1,63.0,17.4,4.3,2.2,1 plate
+381,Gluten-free Protein Bar,Snacks & Sweets,213,21.3,23.4,7.4,3.2,6.4,1 bar
+382,Mashed Honey,Snacks & Sweets,65,0.1,17.1,0.0,0.0,17.1,1 tbsp
+383,Sous-vide Dhokla,Snacks & Sweets,182,9.1,29.6,2.3,3.4,5.7,2 pieces
+384,Chewy Pineapple,Fruits,76,0.9,20.4,0.2,2.1,14.8,1 cup
+385,Flavorful Sardines,Protein Foods,201,24.2,0.0,10.6,0.0,0.0,100g
+386,Sweet Peas (green),Vegetables,132,9.7,23.6,0.7,9.9,9.0,1 cup
+387,Chunky Almond Butter,Snacks & Sweets,168,6.0,5.2,15.4,2.8,1.7,2 tbsp
+388,Vegan Dhokla,Snacks & Sweets,168,8.4,27.3,2.1,3.1,5.2,2 pieces
+389,Grilled Protein Bar,Snacks & Sweets,165,16.5,18.1,5.7,2.5,5.0,1 bar
+390,Tender Duck Breast,Protein Foods,170,20.4,0.0,9.3,0.0,0.0,100g
+391,Frozen Pomegranate,Fruits,97,1.9,22.4,1.4,4.1,16.4,1/2 fruit
+392,Sous-vide Sardines,Protein Foods,193,23.3,0.0,10.2,0.0,0.0,100g
+393,Poached Kombucha,Beverages,26,0.0,6.1,0.0,0.0,3.4,8 oz
+394,Filled Cashews,Nuts & Seeds,164,5.4,9.4,12.6,0.9,2.1,1 oz
+395,Whole Tuna Sandwich,Prepared Meals,312,19.3,28.8,12.8,2.4,4.0,1 sandwich
+396,Layered Crab Meat,Protein Foods,101,19.7,0.0,1.6,0.0,0.0,100g
+397,Classic Garlic,Vegetables,4,0.2,0.8,0.0,0.1,0.0,1 clove
+398,Fresh Pear,Fruits,99,0.7,26.5,0.2,5.4,16.7,1 medium
+399,Spiced White Bread,Grains & Cereals,76,2.2,14.6,0.9,0.7,1.1,1 slice
+400,Mashed Roasted Chana,Snacks & Sweets,119,6.5,19.5,2.2,5.4,1.1,1/4 cup
+401,Wrapped Grilled Chicken Salad,Prepared Meals,303,30.3,13.0,15.6,3.4,4.4,1 serving
+402,Stewed Sushi Roll (California),Prepared Meals,231,8.2,34.4,6.4,2.7,8.2,6 pieces
+403,Battered Yogurt (plain),Dairy & Alternatives,101,5.1,14.2,2.7,0.0,14.2,6 oz
+404,Wet Green Beans,Vegetables,34,2.0,7.9,0.1,3.0,3.3,1 cup
+405,Basted Almond Milk,Dairy & Alternatives,31,1.1,1.1,2.6,0.5,0.0,1 cup
+406,Blanched Papaya,Fruits,54,0.9,13.8,0.2,2.5,7.9,1 cup
+407,Beaten Potato Chips,Snacks & Sweets,169,2.2,16.7,11.1,1.5,0.0,1 oz
+408,Shirred Pork Tenderloin,Protein Foods,159,29.0,0.0,3.8,0.0,0.0,100g
+409,Glazed Kale,Vegetables,31,2.7,5.7,0.6,1.2,1.9,1 cup
+410,Organic Roasted Chana,Snacks & Sweets,124,6.8,20.3,2.3,5.6,1.1,1/4 cup
+411,Mixed Palak Paneer,Protein Foods,276,16.1,13.8,20.7,4.6,2.3,1 bowl
+412,Blanched Trail Mix,Snacks & Sweets,166,4.8,15.2,10.4,1.9,8.6,1/4 cup
+413,Layered Dark Chocolate (70%),Snacks & Sweets,144,1.8,11.0,10.2,2.6,6.0,1 oz
+414,Street-style Pasta (cooked),Grains & Cereals,247,9.1,48.3,1.4,2.8,1.1,1 cup
+415,Restaurant-style Broccoli,Vegetables,49,3.3,9.8,0.5,4.6,1.7,1 cup
+416,Premium Milk (2%),Beverages,117,7.6,11.5,4.8,0.0,11.5,1 cup
+417,Sweet Shrimp,Protein Foods,100,24.1,0.2,0.3,0.0,0.0,100g
+418,Stuffed Peach,Fruits,56,1.3,13.5,0.4,2.2,12.5,1 medium
+419,Crunchy Tofu (firm),Protein Foods,141,16.7,3.0,8.8,1.9,1.0,1/2 block
+420,Sous-vide Flour Tortilla,Grains & Cereals,132,3.4,22.6,3.2,1.3,1.0,1 tortilla
+421,Shirred Greek Yogurt (plain),Protein Foods,105,17.7,6.2,0.8,0.0,4.1,170g
+422,Zesty Cucumber,Vegetables,15,0.6,3.7,0.1,0.4,1.9,1 cup
+423,Beaten Sushi Roll (California),Prepared Meals,292,10.3,43.5,8.0,3.4,10.3,6 pieces
+424,Crispy Rice Cakes,Snacks & Sweets,32,0.6,6.4,0.3,0.4,0.0,1 cake
+425,Soft Butter,Dairy & Alternatives,98,0.1,0.0,11.4,0.0,0.0,1 tbsp
+426,Roasted Apricot,Fruits,16,0.5,3.7,0.1,0.6,2.8,1 fruit
+427,Steamed Asparagus,Vegetables,32,3.7,6.1,0.2,3.3,3.7,6 spears
+428,Keto Upma,Grains & Cereals,262,6.3,44.0,7.3,3.1,1.0,1 bowl
+429,Spiced Mixed Veg Curry,Vegetables,130,3.5,17.3,5.2,4.3,2.6,1 bowl
+430,Parboiled Corn Tortilla,Grains & Cereals,48,1.3,10.1,0.7,1.4,0.0,1 tortilla
+431,Creamy Grilled Fish Tacos,Prepared Meals,274,19.4,26.5,10.6,3.6,2.6,2 tacos
+432,Soft Cantaloupe,Fruits,57,1.3,13.9,0.3,1.5,12.9,1 cup
+433,Paleo Almonds,Nuts & Seeds,179,6.6,6.6,15.3,3.8,1.1,1 oz
+434,Restaurant-style Mango,Fruits,96,1.3,24.1,0.6,2.5,22.3,1 cup
+435,Spicy Beet,Vegetables,50,1.9,11.2,0.2,3.3,7.8,1 medium
+436,Vegan Walnuts,Nuts & Seeds,190,4.5,4.1,19.0,1.9,1.1,1 oz
+437,Basted Cantaloupe,Fruits,45,1.1,11.0,0.3,1.2,10.2,1 cup
+438,Half Granola Bar,Snacks & Sweets,199,3.1,30.3,7.3,2.1,12.6,1 bar
+439,Spiced Mushrooms,Vegetables,15,2.2,2.0,0.2,0.7,1.1,1 cup
+440,Steamed Caesar Salad,Prepared Meals,436,30.2,20.1,26.8,3.4,3.4,1 serving
+441,Wet Coconut Water,Beverages,53,1.9,10.3,0.6,3.0,6.8,1 cup
+442,Mixed Lamb (lean),Protein Foods,260,25.3,0.0,17.2,0.0,0.0,100g
+443,Soft Sesame Seeds,Nuts & Seeds,150,4.5,6.6,13.1,3.1,0.0,1 oz
+444,Diced Fish Curry,Protein Foods,231,20.3,9.2,12.9,1.8,0.9,1 bowl
+445,Chewy Peanut Butter,Snacks & Sweets,177,6.6,5.6,15.1,1.9,2.8,2 tbsp
+446,Whipped Sesame Seeds,Nuts & Seeds,166,4.9,7.3,14.5,3.4,0.0,1 oz
+447,Marinated Samosa,Snacks & Sweets,254,3.9,31.3,13.7,2.9,1.0,1 piece
+448,Organic Lettuce (romaine),Vegetables,8,0.6,2.0,0.1,1.0,1.0,1 cup
+449,Soft Baingan Bharta,Vegetables,116,3.2,15.8,5.3,6.3,4.2,1 bowl
+450,Parboiled Bhel Puri,Snacks & Sweets,155,3.3,31.0,2.2,4.4,4.4,1 plate
+451,Blended Rajma,Protein Foods,275,14.8,44.4,4.2,12.7,2.1,1 bowl
+452,Half Grilled Fish Tacos,Prepared Meals,303,21.4,29.2,11.7,3.9,2.9,2 tacos
+453,Restaurant-style Pretzels,Snacks & Sweets,107,2.6,22.7,0.7,0.9,0.9,1 oz
+454,Glazed Bison (ground),Protein Foods,145,19.9,0.0,6.9,0.0,0.0,100g
+455,Chunky Brown Rice (cooked),Grains & Cereals,191,4.5,39.8,1.6,3.1,0.9,1 cup
+456,Filled Pineapple,Fruits,81,0.9,21.9,0.2,2.2,15.9,1 cup
+457,High-protein Chicken Tikka Masala,Protein Foods,378,27.8,13.9,23.9,3.0,4.0,1 bowl
+458,Restaurant-style Energy Ball (date),Snacks & Sweets,90,1.9,13.3,3.8,1.4,9.5,1 ball
+459,Filled Rajma,Protein Foods,224,12.1,36.2,3.4,10.3,1.7,1 bowl
+460,Scrambled Oatmeal,Grains & Cereals,133,4.7,23.4,2.3,3.5,0.9,1 cup
+461,Simmered Chicken Stir-Fry,Prepared Meals,309,27.1,24.2,11.6,2.9,5.8,1 serving
+462,High-protein Almond Milk,Dairy & Alternatives,31,1.1,1.1,2.6,0.5,0.0,1 cup
+463,Keto Tuna Sandwich,Prepared Meals,384,23.7,35.4,15.8,3.0,5.0,1 sandwich
+464,Low-fat Egg Whites,Protein Foods,17,3.7,0.2,0.1,0.0,0.0,1 large
+465,Poached Lettuce (romaine),Vegetables,7,0.5,1.7,0.1,0.9,0.9,1 cup
+466,Sweet Cream Cheese,Dairy & Alternatives,105,1.9,1.8,10.4,0.0,1.0,1 oz
+467,Juicy Mozzarella,Dairy & Alternatives,89,6.3,0.8,6.6,0.0,0.0,1 oz
+468,Sweet Bhindi Masala,Vegetables,126,2.9,11.6,7.8,4.8,1.9,1 bowl
+469,Folded Cranberry Juice,Beverages,117,1.0,31.1,0.3,0.3,31.1,1 cup
+470,Rich Aloe Vera Juice,Beverages,37,0.3,9.5,0.1,0.0,8.5,8 oz
+471,Mini Peas (green),Vegetables,106,7.7,18.9,0.5,7.9,7.2,1 cup
+472,Marinated Pancakes,Prepared Meals,338,7.7,53.1,9.7,1.9,14.5,3 pancakes
+473,Zesty Poha,Grains & Cereals,171,3.3,36.1,1.4,2.4,0.9,1 bowl
+474,Glazed Green Tea,Beverages,2,0.0,0.0,0.0,0.0,0.0,1 cup
+475,Tender Coconut Milk,Dairy & Alternatives,510,5.0,12.0,52.6,4.9,7.4,1 cup
+476,Braised Grapefruit,Fruits,56,1.1,14.0,0.2,2.1,8.6,1/2 fruit
+477,Simmered Omelette (veggie),Prepared Meals,243,16.6,5.5,17.6,1.1,3.3,1 omelette
+478,Tangy Greek Yogurt (plain),Protein Foods,100,16.8,5.9,0.7,0.0,4.0,170g
+479,Frozen Peanut Butter,Snacks & Sweets,185,6.9,5.9,15.7,2.0,2.9,2 tbsp
+480,Diced Greek Yogurt (plain),Protein Foods,110,18.5,6.5,0.8,0.0,4.3,170g
+481,Triple Black Coffee,Beverages,2,0.3,0.0,0.0,0.0,0.0,1 cup
+482,Stuffed Guava,Fruits,37,1.4,7.9,0.5,2.9,4.9,1 fruit
+483,Triple Almond Milk,Dairy & Alternatives,32,1.1,1.1,2.6,0.5,0.0,1 cup
+484,Soft Granola,Grains & Cereals,566,12.2,76.8,24.1,6.3,26.4,1 cup
+485,Blanched Apple Juice,Beverages,112,0.3,27.5,0.3,0.5,23.6,1 cup
+486,Grilled Chicken Biryani,Prepared Meals,509,25.4,61.4,17.0,4.2,2.1,1 plate
+487,Braised Venison,Protein Foods,155,29.5,0.0,3.2,0.0,0.0,100g
+488,Whole Orange,Fruits,67,1.3,16.1,0.2,3.3,12.9,1 medium
+489,Gluten-free Fried Rice,Prepared Meals,292,8.6,38.6,12.0,1.7,2.6,1 cup
+490,Mixed Milk Chocolate,Snacks & Sweets,156,1.4,17.4,8.9,1.0,15.3,1 oz
+491,Stewed Green Beans,Vegetables,33,1.9,7.5,0.1,2.8,3.2,1 cup
+492,Glazed Fried Rice,Prepared Meals,315,9.3,41.6,12.9,1.9,2.8,1 cup
+493,Poached Pasta (cooked),Grains & Cereals,221,8.1,43.3,1.3,2.5,1.0,1 cup
+494,Whole Veggie Soup,Prepared Meals,119,4.9,17.9,3.0,4.0,6.0,1 bowl
+495,Half Yogurt (plain),Dairy & Alternatives,97,4.9,13.6,2.5,0.0,13.6,6 oz
+496,Sliced Chicken Breast (grilled),Protein Foods,149,28.1,0.0,3.2,0.0,0.0,100g
+497,Tossed Hummus,Snacks & Sweets,187,9.0,16.9,11.2,6.8,0.0,1/3 cup
+498,Crunchy Tomato,Vegetables,20,1.0,4.7,0.2,1.4,2.8,1 medium
+499,Premium Peanut Butter,Snacks & Sweets,208,7.8,6.6,17.7,2.2,3.3,2 tbsp
+500,Steamed Strawberries,Fruits,41,0.9,10.0,0.4,2.5,5.9,1 cup
+501,Whole Lentils (cooked),Protein Foods,192,15.0,33.4,0.7,13.0,3.3,1 cup
+502,Shirred Chickpeas (cooked),Protein Foods,326,18.2,54.6,5.1,15.2,9.7,1 cup
+503,Basted Grilled Fish Tacos,Prepared Meals,310,22.0,30.0,12.0,4.0,3.0,2 tacos
+504,Chunky Salmon Rice Bowl,Prepared Meals,474,31.6,47.4,16.9,3.2,4.3,1 bowl
+505,Low-fat Fried Rice,Prepared Meals,374,11.0,49.4,15.3,2.2,3.3,1 cup
+506,Restaurant-style Grapefruit,Fruits,60,1.1,14.8,0.2,2.2,9.1,1/2 fruit
+507,Hard Salmon Rice Bowl,Prepared Meals,387,25.8,38.7,13.8,2.6,3.5,1 bowl
+508,Diced White Rice (cooked),Grains & Cereals,212,4.4,46.2,0.4,0.6,0.0,1 cup
+509,Vegetarian Artichoke,Vegetables,58,4.1,12.7,0.2,6.7,1.0,1 medium
+510,Quarter Coconut (fresh),Fruits,290,2.7,12.3,27.7,7.4,5.2,1 cup
+511,Sous-vide Peach,Fruits,57,1.3,13.6,0.4,2.2,12.6,1 medium
+512,Shirred Sesame Seeds,Nuts & Seeds,175,5.2,7.7,15.4,3.6,0.0,1 oz
+513,Poached Apple Juice,Beverages,111,0.3,27.1,0.3,0.5,23.2,1 cup
+514,Extra Large Chana Masala,Protein Foods,194,9.2,27.7,5.5,7.4,1.8,1 bowl
+515,Poached Frozen Yogurt,Dairy & Alternatives,109,2.9,21.0,1.4,0.0,16.2,1/2 cup
+516,Restaurant-style Radish,Vegetables,19,0.7,4.0,0.1,1.9,2.0,1 cup
+517,Poached Venison,Protein Foods,156,29.7,0.0,3.2,0.0,0.0,100g
+518,Coated Guava,Fruits,30,1.1,6.6,0.4,2.4,4.1,1 fruit
+519,Paleo Croissant,Grains & Cereals,247,5.0,27.8,12.9,1.6,6.4,1 croissant
+520,Vegan Black Beans (cooked),Protein Foods,225,14.9,40.7,0.9,14.9,1.0,1 cup
+521,Seasoned Whole Wheat Bread,Grains & Cereals,63,3.3,10.9,0.9,1.7,0.9,1 slice
+522,Sliced Whole Wheat Bread,Grains & Cereals,66,3.5,11.5,1.0,1.8,1.0,1 slice
+523,Spicy Veggie Soup,Prepared Meals,105,4.4,15.8,2.6,3.5,5.3,1 bowl
+524,Juicy Veggie Soup,Prepared Meals,136,5.6,20.4,3.4,4.5,6.8,1 bowl
+525,Gluten-free Quinoa (cooked),Grains & Cereals,219,8.0,38.5,3.5,5.1,2.0,1 cup
+526,Chewy Croissant,Grains & Cereals,235,4.8,26.5,12.3,1.5,6.2,1 croissant
+527,Scrambled Strawberries,Fruits,52,1.1,12.8,0.6,3.2,7.4,1 cup
+528,Simmered Bison (ground),Protein Foods,124,17.0,0.0,5.9,0.0,0.0,100g
+529,Classic Pumpkin Seeds,Nuts & Seeds,166,7.6,5.5,14.3,1.9,0.0,1 oz
+530,Simmered Tomato,Vegetables,21,1.0,4.8,0.2,1.4,2.8,1 medium
+531,Triple Macadamia Nuts,Nuts & Seeds,188,2.0,3.7,19.3,2.2,0.9,1 oz
+532,Sliced Crackers (whole wheat),Snacks & Sweets,95,2.4,16.1,2.4,2.3,2.4,6 crackers
+533,Baked Dhokla,Snacks & Sweets,144,7.2,23.4,1.8,2.7,4.5,2 pieces
+534,Premium Trail Mix,Snacks & Sweets,164,4.7,15.0,10.3,1.9,8.5,1/4 cup
+535,Whole Green Beans,Vegetables,31,1.8,7.1,0.1,2.7,3.0,1 cup
+536,Fried Avocado,Fruits,250,3.1,13.5,22.9,10.4,1.0,1 whole
+537,Zesty Kale,Vegetables,30,2.6,5.4,0.5,1.2,1.8,1 cup
+538,Scrambled Cantaloupe,Fruits,52,1.2,12.5,0.3,1.3,11.6,1 cup
+539,Deluxe Sesame Seeds,Nuts & Seeds,179,5.3,7.8,15.7,3.7,0.0,1 oz
+540,Stacked Cream Cheese,Dairy & Alternatives,102,1.8,1.7,10.1,0.0,1.0,1 oz
+541,Breaded Spinach (cooked),Vegetables,41,5.4,7.1,0.5,4.3,1.0,1 cup
+542,Hard Veggie Soup,Prepared Meals,125,5.2,18.8,3.2,4.2,6.3,1 bowl
+543,Low-fat Apricot,Fruits,14,0.4,3.2,0.1,0.5,2.4,1 fruit
+544,Parboiled Grilled Chicken Salad,Prepared Meals,368,36.8,15.8,19.0,4.2,5.3,1 serving
+545,Chewy Fish Curry,Protein Foods,236,20.7,9.4,13.2,1.9,0.9,1 bowl
+546,Basted Soy Milk,Dairy & Alternatives,70,6.1,3.5,3.5,0.4,0.9,1 cup
+547,Blended Strawberries,Fruits,51,1.1,12.4,0.5,3.1,7.3,1 cup
+548,Flavorful Bagel (plain),Grains & Cereals,263,10.7,51.4,1.7,2.1,5.4,1 bagel
+549,Parboiled Masala Dosa,Prepared Meals,355,8.1,55.8,10.2,4.1,2.0,1 dosa
+550,Moist Grapefruit,Fruits,48,0.9,11.8,0.2,1.8,7.3,1/2 fruit
+551,Marinated Shrimp,Protein Foods,114,27.5,0.2,0.3,0.0,0.0,100g
+552,Simmered Chicken Tikka Masala,Protein Foods,388,28.6,14.3,24.5,3.1,4.1,1 bowl
+553,Basted Beef Burrito,Prepared Meals,439,21.5,48.8,17.6,4.9,3.9,1 burrito
+554,Spiced Baingan Bharta,Vegetables,122,3.3,16.7,5.6,6.7,4.4,1 bowl
+555,Rich Cottage Cheese,Protein Foods,177,30.4,6.5,2.5,0.0,6.5,1 cup
+556,Roasted Energy Ball (date),Snacks & Sweets,95,2.0,13.9,4.0,1.5,10.0,1 ball
+557,Premium Butter,Dairy & Alternatives,106,0.1,0.0,12.4,0.0,0.0,1 tbsp
+558,Moist Turkey Breast,Protein Foods,118,26.3,0.0,0.6,0.0,0.0,100g
+559,Frozen Soy Milk,Dairy & Alternatives,80,7.0,4.0,4.0,0.5,1.0,1 cup
+560,Supreme Matcha Latte,Beverages,64,2.8,7.2,2.8,1.0,4.6,1 cup
+561,Fried Guava,Fruits,34,1.2,7.3,0.5,2.7,4.5,1 fruit
+562,Basted Caesar Salad,Prepared Meals,395,27.4,18.3,24.3,3.1,3.1,1 serving
+563,Organic Peanut Butter,Snacks & Sweets,187,7.0,5.9,15.9,2.0,3.0,2 tbsp
+564,Baked Millet (cooked),Grains & Cereals,204,6.0,40.4,1.7,2.2,0.0,1 cup
+565,Gluten-free Peanuts,Nuts & Seeds,146,6.3,4.5,12.6,2.1,0.9,1 oz
+566,Stewed Popcorn (air-popped),Snacks & Sweets,33,1.1,6.4,0.4,1.3,0.0,1 cup
+567,Rolled Energy Ball (date),Snacks & Sweets,102,2.2,14.9,4.3,1.6,10.7,1 ball
+568,Moist Mutton Curry,Protein Foods,278,21.7,10.4,17.4,1.7,1.7,1 bowl
+569,Tangy Pecans,Nuts & Seeds,187,2.5,3.8,19.1,2.6,0.9,1 oz
+570,Vegetarian Mango,Fruits,103,1.4,25.9,0.6,2.7,23.9,1 cup
+571,Baked Pork Tenderloin,Protein Foods,145,26.3,0.0,3.5,0.0,0.0,100g
+572,Shirred Rajma,Protein Foods,230,12.4,37.1,3.5,10.6,1.8,1 bowl
+573,Sous-vide Fish Curry,Protein Foods,253,22.3,10.1,14.2,2.0,1.0,1 bowl
+574,Baked Pineapple,Fruits,88,1.0,23.8,0.2,2.4,17.3,1 cup
+575,Juicy Poha,Grains & Cereals,172,3.3,36.3,1.4,2.4,1.0,1 bowl
+576,Breaded Carrot,Vegetables,22,0.6,5.4,0.1,1.6,2.7,1 medium
+577,Hard Pasta (cooked),Grains & Cereals,236,8.6,46.1,1.4,2.6,1.1,1 cup
+578,Seasoned Greek Yogurt (plain),Protein Foods,91,15.3,5.4,0.7,0.0,3.6,170g
+579,Poached Corn Tortilla,Grains & Cereals,53,1.4,11.3,0.8,1.5,0.0,1 tortilla
+580,Simmered Parmesan,Dairy & Alternatives,116,10.6,1.0,7.7,0.0,0.0,1 oz
+581,Extra Large Parmesan,Dairy & Alternatives,100,9.2,0.9,6.7,0.0,0.0,1 oz
+582,Simmered Roasted Chana,Snacks & Sweets,114,6.2,18.6,2.1,5.2,1.0,1/4 cup
+583,Aromatic Mushrooms,Vegetables,16,2.4,2.2,0.2,0.8,1.1,1 cup
+584,Spicy Pasta (cooked),Grains & Cereals,253,9.3,49.5,1.5,2.8,1.1,1 cup
+585,Boiled Matcha Latte,Beverages,76,3.3,8.6,3.3,1.1,5.4,1 cup
+586,Quarter Butter Chicken,Protein Foods,476,29.5,18.1,31.8,2.3,5.7,1 bowl
+587,Stewed Celery,Vegetables,6,0.3,0.9,0.1,0.6,0.9,1 stalk
+588,Steamed Kombucha,Beverages,25,0.0,5.8,0.0,0.0,3.3,8 oz
+589,Street-style Almonds,Nuts & Seeds,176,6.5,6.5,15.0,3.7,1.1,1 oz
+590,Sweet Bagel (plain),Grains & Cereals,266,10.8,52.0,1.7,2.1,5.5,1 bagel
+591,Seasoned Croissant,Grains & Cereals,216,4.4,24.3,11.3,1.4,5.6,1 croissant
+592,Crispy Bell Pepper (red),Vegetables,55,1.8,10.6,0.5,3.6,7.1,1 medium
+593,Aromatic Protein Shake,Beverages,160,24.9,7.9,3.0,1.0,4.0,12 oz
+594,Filled Pretzels,Snacks & Sweets,115,2.8,24.5,0.7,0.9,1.0,1 oz
+595,Whipped Lettuce (romaine),Vegetables,8,0.6,2.0,0.1,1.0,1.0,1 cup
+596,Filled Strawberries,Fruits,54,1.1,13.2,0.6,3.3,7.7,1 cup
+597,Crispy Cucumber,Vegetables,15,0.6,3.6,0.1,0.4,1.8,1 cup
+598,Classic Whole Wheat Pasta,Grains & Cereals,172,7.4,36.5,0.8,6.3,1.0,1 cup
+599,Vegetarian Artichoke,Vegetables,57,4.0,12.3,0.2,6.5,0.9,1 medium
+600,Fresh Pork Tenderloin,Protein Foods,130,23.6,0.0,3.1,0.0,0.0,100g
+601,Crispy Hummus,Snacks & Sweets,193,9.3,17.4,11.6,7.0,0.0,1/3 cup
+602,Steamed Chicken Breast (grilled),Protein Foods,172,32.4,0.0,3.7,0.0,0.0,100g
+603,Stacked Upma,Grains & Cereals,241,5.8,40.5,6.7,2.9,1.0,1 bowl
+604,Mini Lamb (lean),Protein Foods,265,25.7,0.0,17.5,0.0,0.0,100g
+605,Deluxe Chia Seeds,Nuts & Seeds,128,4.1,11.1,8.0,9.9,0.0,1 oz
+606,Marinated Black Coffee,Beverages,2,0.3,0.0,0.0,0.0,0.0,1 cup
+607,Seasoned Chai Latte,Beverages,121,4.1,17.2,4.1,0.0,15.1,1 cup
+608,Keto Egg Whites,Protein Foods,14,3.1,0.2,0.1,0.0,0.0,1 large
+609,Spiced Samosa,Snacks & Sweets,232,3.6,28.5,12.5,2.7,0.9,1 piece
+610,Fried Pine Nuts,Nuts & Seeds,203,4.1,3.9,20.2,1.1,1.1,1 oz
+611,Spicy Cashews,Nuts & Seeds,154,5.1,8.9,11.8,0.9,1.9,1 oz
+612,Grilled Kidney Beans,Protein Foods,244,16.4,43.5,1.0,11.9,1.1,1 cup
+613,Sweet Bagel (plain),Grains & Cereals,230,9.4,45.0,1.4,1.8,4.7,1 bagel
+614,Battered Sunflower Seeds,Nuts & Seeds,182,6.0,7.7,15.5,3.5,1.1,1 oz
+615,Low-fat Orange Juice,Beverages,108,1.7,25.2,0.5,0.5,20.3,1 cup
+616,Spiced Crackers (whole wheat),Snacks & Sweets,109,2.7,18.4,2.7,2.6,2.7,6 crackers
+617,Boiled Milk (2%),Beverages,139,9.1,13.6,5.7,0.0,13.6,1 cup
+618,Sous-vide Watermelon,Fruits,52,1.0,13.6,0.2,0.7,10.2,1 cup
+619,Juicy Protein Bar,Snacks & Sweets,206,20.6,22.5,7.1,3.1,6.2,1 bar
+620,Vegan Flour Tortilla,Grains & Cereals,128,3.3,21.9,3.1,1.3,0.9,1 tortilla
+621,Spicy Almond Butter,Snacks & Sweets,216,7.7,6.6,19.8,3.7,2.2,2 tbsp
+622,Wet Ricotta Cheese,Dairy & Alternatives,168,13.7,5.9,9.8,0.0,0.0,1/2 cup
+623,Homestyle Chicken Breast (grilled),Protein Foods,169,31.8,0.0,3.7,0.0,0.0,100g
+624,High-protein Baingan Bharta,Vegetables,116,3.2,15.8,5.3,6.3,4.2,1 bowl
+625,Folded Barley (cooked),Grains & Cereals,190,3.5,43.2,0.7,5.9,0.0,1 cup
+626,Stuffed Tuna Sandwich,Prepared Meals,402,24.8,37.1,16.5,3.1,5.2,1 sandwich
+627,Juicy Whole Milk,Dairy & Alternatives,153,8.2,12.4,8.2,0.0,12.4,1 cup
+628,"Simmered Beef (lean, grilled)",Protein Foods,213,22.1,0.0,12.8,0.0,0.0,100g
+629,Battered Dark Chocolate (70%),Snacks & Sweets,178,2.3,13.6,12.5,3.2,7.3,1 oz
+630,Tangy Butter,Dairy & Alternatives,90,0.1,0.0,10.6,0.0,0.0,1 tbsp
+631,Vegan White Rice (cooked),Grains & Cereals,174,3.6,38.0,0.3,0.5,0.0,1 cup
+632,Pureed Sour Cream,Dairy & Alternatives,23,0.3,0.5,2.4,0.0,0.0,1 tbsp
+633,Frozen Cherry,Fruits,85,1.5,21.6,0.3,2.9,17.7,1 cup
+634,Deluxe Feta Cheese,Dairy & Alternatives,80,4.3,1.3,6.4,0.0,1.1,1 oz
+635,Mixed Shrimp,Protein Foods,95,23.0,0.2,0.3,0.0,0.0,100g
+636,Vegetarian Parmesan,Dairy & Alternatives,121,11.0,1.0,8.0,0.0,0.0,1 oz
+637,Aromatic Spinach (cooked),Vegetables,39,5.2,6.7,0.5,4.1,0.9,1 cup
+638,Braised Almond Milk,Dairy & Alternatives,31,1.1,1.1,2.6,0.5,0.0,1 cup
+639,Whipped Aloo Paratha,Prepared Meals,308,6.4,42.5,12.8,4.3,1.1,1 paratha
+640,Crunchy Masala Dosa,Prepared Meals,374,8.5,58.8,10.7,4.3,2.1,1 dosa
+641,Sweet Chicken Stir-Fry,Prepared Meals,327,28.7,25.6,12.3,3.1,6.1,1 serving
+642,Mixed Butter,Dairy & Alternatives,104,0.1,0.0,12.2,0.0,0.0,1 tbsp
+643,Chewy Cornflakes,Grains & Cereals,111,2.1,26.5,0.2,0.8,3.4,1 cup
+644,Wrapped Dhokla,Snacks & Sweets,181,9.0,29.3,2.3,3.4,5.6,2 pieces
+645,High-protein Cranberry Juice,Beverages,122,1.1,32.6,0.3,0.3,32.6,1 cup
+646,Paleo Chicken Breast (grilled),Protein Foods,174,32.7,0.0,3.8,0.0,0.0,100g
+647,Juicy Peanut Butter,Snacks & Sweets,204,7.7,6.5,17.4,2.2,3.2,2 tbsp
+648,Frozen Whey Protein Powder,Protein Foods,119,23.8,3.0,1.0,0.0,1.0,1 scoop
+649,Mini Zucchini,Vegetables,29,2.2,5.3,0.5,1.8,4.4,1 medium
+650,Grilled Jeera Rice,Grains & Cereals,214,3.9,43.7,1.9,1.0,0.0,1 cup
+651,Mashed Dark Chocolate (70%),Snacks & Sweets,152,1.9,11.6,10.7,2.8,6.3,1 oz
+652,Mini Tuna Sandwich,Prepared Meals,391,24.1,36.0,16.0,3.0,5.1,1 sandwich
+653,Flavorful Tomato,Vegetables,25,1.2,5.7,0.2,1.7,3.3,1 medium
+654,Rich Eggplant,Vegetables,36,0.8,9.1,0.2,2.5,3.1,1 cup
+655,Mixed Sardines,Protein Foods,225,27.0,0.0,11.9,0.0,0.0,100g
+656,Vegetarian Whole Wheat Pasta,Grains & Cereals,193,8.3,40.8,0.9,7.0,1.1,1 cup
+657,Poached Peas (green),Vegetables,121,8.8,21.6,0.6,9.0,8.2,1 cup
+658,Blended Peach,Fruits,51,1.2,12.2,0.4,2.0,11.3,1 medium
+659,Soft Cashews,Nuts & Seeds,165,5.5,9.5,12.7,0.9,2.1,1 oz
+660,Braised Garlic,Vegetables,4,0.2,1.0,0.0,0.1,0.0,1 clove
+661,Vegan Green Tea,Beverages,2,0.0,0.0,0.0,0.0,0.0,1 cup
+662,Braised Soy Milk,Dairy & Alternatives,86,7.5,4.3,4.3,0.5,1.0,1 cup
+663,Dry Sushi Roll (California),Prepared Meals,291,10.3,43.3,8.0,3.4,10.3,6 pieces
+664,Filled Dhokla,Snacks & Sweets,181,9.1,29.5,2.3,3.4,5.7,2 pieces
+665,Glazed Radish,Vegetables,16,0.6,3.3,0.1,1.6,1.7,1 cup
+666,Coated Croissant,Grains & Cereals,216,4.4,24.3,11.3,1.4,5.6,1 croissant
+667,Glazed Aloo Paratha,Prepared Meals,275,5.7,37.9,11.4,3.8,0.9,1 paratha
+668,Roasted White Bread,Grains & Cereals,60,1.7,11.5,0.7,0.5,0.9,1 slice
+669,Street-style Kiwi,Fruits,34,0.6,8.1,0.4,1.7,4.9,1 medium
+670,Supreme Peas (green),Vegetables,120,8.8,21.5,0.6,9.0,8.2,1 cup
+671,Grilled Chicken Breast (grilled),Protein Foods,181,34.0,0.0,3.9,0.0,0.0,100g
+672,Pureed Oatmeal,Grains & Cereals,130,4.6,22.8,2.2,3.4,0.9,1 cup
+673,Vegan Sunflower Seeds,Nuts & Seeds,168,5.6,7.1,14.3,3.2,1.0,1 oz
+674,Quarter Lemon,Fruits,17,0.6,4.8,0.2,1.6,0.9,1 fruit
+675,Battered Cottage Cheese,Protein Foods,176,30.1,6.5,2.5,0.0,6.5,1 cup
+676,Parboiled Black Beans (cooked),Protein Foods,228,15.1,41.3,0.9,15.1,1.0,1 cup
+677,Vegan Pine Nuts,Nuts & Seeds,188,3.8,3.6,18.7,1.0,1.0,1 oz
+678,Parboiled Poha,Grains & Cereals,186,3.6,39.4,1.6,2.6,1.0,1 bowl
+679,Vegetarian Fish Curry,Protein Foods,216,19.0,8.7,12.1,1.7,0.9,1 bowl
+680,Restaurant-style Oatmeal,Grains & Cereals,142,5.0,25.0,2.4,3.7,1.0,1 cup
+681,Deluxe Butter Chicken,Protein Foods,419,25.9,16.0,27.9,2.0,5.0,1 bowl
+682,Dry Jeera Rice,Grains & Cereals,247,4.5,50.5,2.2,1.1,0.0,1 cup
+683,Shirred Upma,Grains & Cereals,235,5.6,39.5,6.6,2.8,0.9,1 bowl
+684,Vegan Venison,Protein Foods,142,27.0,0.0,2.9,0.0,0.0,100g
+685,Stuffed Peas (green),Vegetables,135,9.8,24.1,0.7,10.1,9.2,1 cup
+686,Boiled Venison,Protein Foods,158,30.1,0.0,3.2,0.0,0.0,100g
+687,Moist Palak Paneer,Protein Foods,270,15.8,13.5,20.3,4.5,2.3,1 bowl
+688,Poached Tempeh,Protein Foods,195,20.2,8.1,11.1,0.0,0.0,100g
+689,Coated Beet,Vegetables,63,2.4,14.0,0.2,4.2,9.8,1 medium
+690,Simmered Mediterranean Plate,Prepared Meals,405,19.2,37.2,21.3,8.5,5.3,1 plate
+691,Crunchy Rice Cakes,Snacks & Sweets,39,0.8,7.9,0.3,0.4,0.0,1 cake
+692,Classic Lettuce (romaine),Vegetables,8,0.6,1.9,0.1,1.0,1.0,1 cup
+693,Battered Masala Dosa,Prepared Meals,395,9.0,62.1,11.3,4.5,2.3,1 dosa
+694,Creamy Chai Latte,Beverages,104,3.5,14.8,3.5,0.0,13.0,1 cup
+695,Wrapped Cranberry Juice,Beverages,108,1.0,28.8,0.3,0.3,28.8,1 cup
+696,Chunky Pear,Fruits,86,0.6,23.0,0.2,4.7,14.5,1 medium
+697,Wrapped Chana Masala,Protein Foods,191,9.1,27.3,5.5,7.3,1.8,1 bowl
+698,Dry Hemp Seeds,Nuts & Seeds,154,8.9,2.4,13.6,1.1,0.0,1 oz
+699,Moist Cranberry Juice,Beverages,107,0.9,28.5,0.3,0.3,28.5,1 cup
+700,Breaded Kale,Vegetables,32,2.8,5.9,0.6,1.3,2.0,1 cup
+701,Frozen Dhokla,Snacks & Sweets,168,8.4,27.4,2.1,3.2,5.3,2 pieces
+702,Gluten-free Mutton Curry,Protein Foods,349,27.3,13.1,21.8,2.2,2.2,1 bowl
+703,Layered Smoothie (berry),Beverages,192,3.7,34.7,4.5,3.7,25.6,12 oz
+704,Crunchy Cream Cheese,Dairy & Alternatives,117,2.1,2.0,11.6,0.0,1.1,1 oz
+705,Breaded Chicken Noodle Soup,Prepared Meals,168,11.6,19.2,4.8,1.0,2.9,1 bowl
+706,Organic Pineapple,Fruits,100,1.1,26.8,0.2,2.8,19.5,1 cup
+707,Low-fat Pumpkin Seeds,Nuts & Seeds,143,6.6,4.7,12.3,1.6,0.0,1 oz
+708,Deluxe Aloo Paratha,Prepared Meals,298,6.2,41.1,12.3,4.1,1.0,1 paratha
+709,Mixed Cornbread,Grains & Cereals,169,4.2,27.3,4.5,1.4,5.9,1 piece
+710,Vegan Crab Meat,Protein Foods,100,19.5,0.0,1.6,0.0,0.0,100g
+711,Coddled Dhokla,Snacks & Sweets,151,7.6,24.6,1.9,2.8,4.7,2 pieces
+712,Frozen Venison,Protein Foods,145,27.5,0.0,3.0,0.0,0.0,100g
+713,Sliced Milk (2%),Beverages,133,8.7,13.1,5.5,0.0,13.1,1 cup
+714,Fresh Shrimp,Protein Foods,103,24.9,0.2,0.3,0.0,0.0,100g
+715,Tender Carrot,Vegetables,20,0.5,5.0,0.1,1.4,2.5,1 medium
+716,Simmered Flour Tortilla,Grains & Cereals,148,3.8,25.5,3.6,1.5,1.1,1 tortilla
+717,Zesty Pecans,Nuts & Seeds,177,2.3,3.6,18.1,2.4,0.9,1 oz
+718,Wet Chicken Breast (grilled),Protein Foods,139,26.1,0.0,3.0,0.0,0.0,100g
+719,Supreme Kale,Vegetables,38,3.3,6.9,0.7,1.5,2.3,1 cup
+720,Paleo Pasta (cooked),Grains & Cereals,255,9.3,49.9,1.5,2.8,1.1,1 cup
+721,Boiled Chai Latte,Beverages,119,4.0,16.8,4.0,0.0,14.8,1 cup
+722,Spiced Chicken Biryani,Prepared Meals,493,24.7,59.6,16.4,4.1,2.1,1 plate
+723,Spicy Zucchini,Vegetables,28,2.1,5.1,0.5,1.7,4.3,1 medium
+724,Extra Large Lentils (cooked),Protein Foods,205,16.0,35.7,0.7,13.9,3.5,1 cup
+725,Crispy Grilled Fish Tacos,Prepared Meals,254,18.0,24.5,9.8,3.3,2.4,2 tacos
+726,Homestyle Lettuce (romaine),Vegetables,9,0.6,2.1,0.1,1.1,1.1,1 cup
+727,Flavorful White Bread,Grains & Cereals,68,2.0,13.2,0.8,0.6,1.0,1 slice
+728,Quarter Lettuce (romaine),Vegetables,9,0.7,2.2,0.1,1.1,1.1,1 cup
+729,Beaten Kiwi,Fruits,40,0.7,9.5,0.4,2.0,5.7,1 medium
+730,Mixed Coconut Milk,Dairy & Alternatives,622,6.2,14.7,64.3,5.9,9.0,1 cup
+731,Vegetarian Fried Rice,Prepared Meals,302,8.9,39.9,12.4,1.8,2.7,1 cup
+732,Whipped Artichoke,Vegetables,70,4.9,15.2,0.2,8.0,1.1,1 medium
+733,Creamy Bison (ground),Protein Foods,128,17.6,0.0,6.1,0.0,0.0,100g
+734,Zesty Milk Chocolate,Snacks & Sweets,129,1.2,14.3,7.3,0.8,12.6,1 oz
+735,Braised Samosa,Snacks & Sweets,257,4.0,31.7,13.9,3.0,1.0,1 piece
+736,Baked Pumpkin Seeds,Nuts & Seeds,170,7.9,5.6,14.7,1.9,0.0,1 oz
+737,Shirred Kale,Vegetables,29,2.6,5.3,0.5,1.1,1.8,1 cup
+738,Triple Tuna Sandwich,Prepared Meals,413,25.5,38.1,17.0,3.2,5.4,1 sandwich
+739,Folded Frozen Yogurt,Dairy & Alternatives,119,3.1,23.0,1.6,0.0,17.7,1/2 cup
+740,Supreme Pork Tenderloin,Protein Foods,151,27.4,0.0,3.6,0.0,0.0,100g
+741,Double Beef Burrito,Prepared Meals,502,24.5,55.8,20.1,5.6,4.5,1 burrito
+742,Coated Asparagus,Vegetables,26,2.9,4.9,0.2,2.7,2.9,6 spears
+743,Sweet Samosa,Snacks & Sweets,240,3.7,29.6,12.9,2.8,0.9,1 piece
+744,Spicy Fried Rice,Prepared Meals,382,11.3,50.4,15.7,2.3,3.4,1 cup
+745,Flavorful Samosa,Snacks & Sweets,288,4.4,35.4,15.5,3.3,1.1,1 piece
+746,Grilled Egg Whites,Protein Foods,14,3.1,0.2,0.1,0.0,0.0,1 large
+747,Poached Bhel Puri,Snacks & Sweets,138,2.9,27.5,2.0,3.9,3.9,1 plate
+748,Blended White Rice (cooked),Grains & Cereals,192,4.0,41.9,0.4,0.6,0.0,1 cup
+749,Hard Honey,Snacks & Sweets,73,0.1,19.2,0.0,0.0,19.2,1 tbsp
+750,Zesty Black Coffee,Beverages,2,0.3,0.0,0.0,0.0,0.0,1 cup
+751,Keto Dhokla,Snacks & Sweets,177,8.9,28.8,2.2,3.3,5.5,2 pieces
+752,Extra Large Artichoke,Vegetables,61,4.3,13.3,0.2,7.0,1.0,1 medium
+753,Crispy Cream Cheese,Dairy & Alternatives,109,1.9,1.8,10.8,0.0,1.1,1 oz
+754,Wet Fried Rice,Prepared Meals,290,8.5,38.3,11.9,1.7,2.6,1 cup
+755,Mini Carrot,Vegetables,26,0.7,6.3,0.1,1.8,3.1,1 medium
+756,Vegan Almond Milk,Dairy & Alternatives,30,1.0,1.0,2.5,0.5,0.0,1 cup
+757,Tangy Omelette (veggie),Prepared Meals,213,14.5,4.8,15.4,0.9,2.9,1 omelette
+758,Breaded Soy Milk,Dairy & Alternatives,82,7.2,4.1,4.1,0.5,1.0,1 cup
+759,Tender Turkey Breast,Protein Foods,147,32.8,0.0,0.7,0.0,0.0,100g
+760,Stacked Plum,Fruits,42,0.6,10.1,0.3,1.3,9.3,1 medium
+761,Chewy Dal Makhani,Protein Foods,293,12.6,33.5,12.6,10.5,2.1,1 bowl
+762,Triple Papaya,Fruits,59,1.0,15.0,0.2,2.7,8.6,1 cup
+763,Whipped Overnight Oats,Prepared Meals,280,10.0,42.0,8.0,6.0,12.0,1 serving
+764,Half Tempeh,Protein Foods,186,19.2,7.7,10.6,0.0,0.0,100g
+765,Organic Cornflakes,Grains & Cereals,104,1.9,24.7,0.2,0.7,3.1,1 cup
+766,Stuffed Tempeh,Protein Foods,224,23.2,9.3,12.7,0.0,0.0,100g
+767,Scrambled Oatmeal,Grains & Cereals,138,4.9,24.3,2.3,3.6,0.9,1 cup
+768,Coddled Salmon (baked),Protein Foods,246,23.6,0.0,15.3,0.0,0.0,100g
+769,Tender Orange,Fruits,51,1.0,12.4,0.2,2.6,9.9,1 medium
+770,Coddled Trail Mix,Snacks & Sweets,167,4.8,15.3,10.5,1.9,8.6,1/4 cup
+771,Chewy Radish,Vegetables,17,0.7,3.4,0.1,1.7,1.8,1 cup
+772,Baked Overnight Oats,Prepared Meals,242,8.6,36.3,6.9,5.2,10.4,1 serving
+773,Chunky Cream Cheese,Dairy & Alternatives,92,1.6,1.5,9.1,0.0,0.9,1 oz
+774,Spicy Ice Cream (vanilla),Dairy & Alternatives,134,2.3,15.7,7.1,0.0,13.7,1/2 cup
+775,Extra Large Poha,Grains & Cereals,203,3.9,42.9,1.7,2.8,1.1,1 bowl
+776,"Sous-vide Beef (lean, grilled)",Protein Foods,234,24.3,0.0,14.1,0.0,0.0,100g
+777,Juicy Turkey Burger,Prepared Meals,325,26.0,26.0,13.0,1.8,5.5,1 burger
+778,Filled Pistachios,Nuts & Seeds,168,6.4,8.5,13.8,3.0,2.1,1 oz
+779,Battered Kidney Beans,Protein Foods,252,16.9,45.0,1.0,12.3,1.1,1 cup
+780,Steamed Tomato,Vegetables,25,1.2,5.7,0.2,1.7,3.4,1 medium
+781,Wrapped Hummus,Snacks & Sweets,175,8.5,15.8,10.6,6.4,0.0,1/3 cup
+782,Extra Large Protein Shake,Beverages,150,23.3,7.4,2.8,1.0,3.7,12 oz
+783,Parboiled Fish Curry,Protein Foods,220,19.3,8.8,12.3,1.8,0.9,1 bowl
+784,Poached Cod Fish,Protein Foods,69,15.2,0.0,0.6,0.0,0.0,100g
+785,Mini Dhokla,Snacks & Sweets,175,8.8,28.5,2.2,3.3,5.5,2 pieces
+786,Sous-vide Cabbage,Vegetables,24,1.4,5.4,0.1,2.4,3.2,1 cup
+787,Blanched Black Coffee,Beverages,2,0.3,0.0,0.0,0.0,0.0,1 cup
+788,Gluten-free Dal Makhani,Protein Foods,240,10.3,27.4,10.3,8.6,1.7,1 bowl
+789,Soft Masala Dosa,Prepared Meals,360,8.2,56.6,10.3,4.1,2.1,1 dosa
+790,Moist Yogurt (plain),Dairy & Alternatives,102,5.2,14.4,2.7,0.0,14.4,6 oz
+791,Boiled Ricotta Cheese,Dairy & Alternatives,167,13.7,5.9,9.8,0.0,0.0,1/2 cup
+792,Creamy Artichoke,Vegetables,64,4.5,13.9,0.2,7.3,1.0,1 medium
+793,Juicy Ricotta Cheese,Dairy & Alternatives,177,14.5,6.3,10.4,0.0,0.0,1/2 cup
+794,Savory Mushrooms,Vegetables,13,1.9,1.7,0.2,0.6,0.9,1 cup
+795,Spicy Protein Bowl,Prepared Meals,442,36.8,42.1,14.7,6.3,4.2,1 bowl
+796,Fried Egg Whites,Protein Foods,14,3.1,0.2,0.1,0.0,0.0,1 large
+797,Boiled Peas (green),Vegetables,106,7.7,19.0,0.5,7.9,7.2,1 cup
+798,Mixed Mixed Veg Curry,Vegetables,130,3.5,17.3,5.2,4.3,2.6,1 bowl
+799,Deluxe Tempeh,Protein Foods,198,20.5,8.2,11.3,0.0,0.0,100g
+800,Soft Chicken Breast (grilled),Protein Foods,156,29.4,0.0,3.4,0.0,0.0,100g
+801,Keto Upma,Grains & Cereals,245,5.9,41.1,6.9,2.9,1.0,1 bowl
+802,Tangy Protein Bar,Snacks & Sweets,177,17.7,19.5,6.2,2.7,5.3,1 bar
+803,Whole Almonds,Nuts & Seeds,193,7.1,7.1,16.5,4.1,1.2,1 oz
+804,Coddled Corn (sweet),Vegetables,158,6.0,34.7,2.4,4.3,10.7,1 ear
+805,Marinated Quinoa (cooked),Grains & Cereals,199,7.3,34.9,3.2,4.6,1.8,1 cup
+806,Baked Dark Chocolate (70%),Snacks & Sweets,186,2.4,14.2,13.0,3.4,7.6,1 oz
+807,Fried Butter,Dairy & Alternatives,98,0.1,0.0,11.5,0.0,0.0,1 tbsp
+808,Zesty Bhindi Masala,Vegetables,121,2.8,11.2,7.4,4.7,1.9,1 bowl
+809,Simmered Pancakes,Prepared Meals,408,9.3,64.2,11.7,2.3,17.5,3 pancakes
+810,Classic Chia Seeds,Nuts & Seeds,142,4.5,12.4,8.9,11.0,0.0,1 oz
+811,Sous-vide Yogurt (plain),Dairy & Alternatives,102,5.2,14.3,2.7,0.0,14.3,6 oz
+812,Gluten-free Pumpkin Seeds,Nuts & Seeds,159,7.3,5.2,13.7,1.8,0.0,1 oz
+813,Wet Tuna (canned),Protein Foods,121,27.2,0.0,0.8,0.0,0.0,100g
+814,Classic Pomegranate,Fruits,87,1.7,19.9,1.2,3.7,14.6,1/2 fruit
+815,Roasted Lemonade,Beverages,107,0.2,27.9,0.1,0.2,27.0,1 cup
+816,Wrapped Parmesan,Dairy & Alternatives,103,9.4,0.9,6.8,0.0,0.0,1 oz
+817,Blended Salmon Rice Bowl,Prepared Meals,510,34.0,51.0,18.2,3.4,4.6,1 bowl
+818,Supreme Turkey Breast,Protein Foods,133,29.7,0.0,0.7,0.0,0.0,100g
+819,Scrambled Sushi Roll (California),Prepared Meals,245,8.6,36.5,6.7,2.9,8.6,6 pieces
+820,Tender Spinach (cooked),Vegetables,39,5.1,6.7,0.5,4.1,0.9,1 cup
+821,Steamed Veggie Soup,Prepared Meals,116,4.8,17.4,2.9,3.9,5.8,1 bowl
+822,Crispy Bison (ground),Protein Foods,162,22.3,0.0,7.8,0.0,0.0,100g
+823,Seasoned Masala Dosa,Prepared Meals,320,7.3,50.3,9.1,3.7,1.8,1 dosa
+824,Aromatic Pasta Primavera,Prepared Meals,464,14.6,67.3,14.6,6.1,7.3,1 serving
+825,Fried Lettuce (romaine),Vegetables,8,0.6,1.9,0.1,1.0,1.0,1 cup
+826,Street-style Lettuce (romaine),Vegetables,8,0.6,2.0,0.1,1.0,1.0,1 cup
+827,Poached Macadamia Nuts,Nuts & Seeds,214,2.3,4.2,22.0,2.5,1.0,1 oz
+828,Double Chana Masala,Protein Foods,196,9.3,28.0,5.6,7.5,1.9,1 bowl
+829,Stacked Skim Milk,Dairy & Alternatives,91,8.7,13.1,0.2,0.0,13.1,1 cup
+830,Juicy Kiwi,Fruits,38,0.7,9.0,0.4,1.9,5.4,1 medium
+831,Folded Whey Protein Powder,Protein Foods,124,24.9,3.1,1.0,0.0,1.0,1 scoop
+832,Chewy Sweet Potato,Vegetables,106,2.3,24.6,0.1,3.9,7.2,1 medium
+833,Smooth Quinoa (cooked),Grains & Cereals,198,7.2,34.7,3.2,4.6,1.8,1 cup
+834,Aromatic Bhel Puri,Snacks & Sweets,125,2.7,24.9,1.8,3.6,3.6,1 plate
+835,Poached Pineapple,Fruits,81,0.9,21.8,0.2,2.2,15.8,1 cup
+836,Steamed Fish Curry,Protein Foods,278,24.5,11.1,15.6,2.2,1.1,1 bowl
+837,Poached Pine Nuts,Nuts & Seeds,208,4.2,4.0,20.7,1.1,1.1,1 oz
+838,Smooth Beet,Vegetables,63,2.4,14.1,0.2,4.2,9.8,1 medium
+839,Breaded Rajma,Protein Foods,226,12.1,36.4,3.5,10.4,1.7,1 bowl
+840,Juicy Almond Butter,Snacks & Sweets,181,6.4,5.5,16.6,3.1,1.8,2 tbsp
+841,Fresh Almond Milk,Dairy & Alternatives,29,1.0,1.0,2.4,0.5,0.0,1 cup
+842,Rolled Pecans,Nuts & Seeds,209,2.8,4.3,21.3,2.9,1.0,1 oz
+843,Seasoned Brussels Sprouts,Vegetables,50,3.6,9.9,0.7,3.7,2.7,1 cup
+844,Supreme Oat Milk,Dairy & Alternatives,96,2.4,12.8,4.0,1.6,5.6,1 cup
+845,Hard Rye Bread,Grains & Cereals,78,2.6,14.1,1.1,1.8,1.0,1 slice
+846,Marinated Zucchini,Vegetables,35,2.6,6.4,0.7,2.2,5.3,1 medium
+847,Crispy Pineapple,Fruits,82,0.9,22.1,0.2,2.3,16.1,1 cup
+848,Battered Crackers (whole wheat),Snacks & Sweets,113,2.9,19.2,2.9,2.8,2.9,6 crackers
+849,Fresh Mushrooms,Vegetables,16,2.4,2.1,0.2,0.8,1.1,1 cup
+850,Basted Pecans,Nuts & Seeds,211,2.8,4.3,21.5,2.9,1.0,1 oz
+851,Baked Croissant,Grains & Cereals,206,4.2,23.1,10.7,1.3,5.4,1 croissant
+852,Coated Pecans,Nuts & Seeds,190,2.5,3.9,19.4,2.6,0.9,1 oz
+853,Scrambled Milk (2%),Beverages,140,9.2,13.8,5.8,0.0,13.8,1 cup
+854,Low-fat Roasted Chana,Snacks & Sweets,126,6.9,20.6,2.3,5.7,1.1,1/4 cup
+855,Double Couscous,Grains & Cereals,188,6.4,38.5,0.3,2.4,0.0,1 cup
+856,Double Hummus,Snacks & Sweets,172,8.3,15.5,10.3,6.2,0.0,1/3 cup
+857,Stewed Turkey Breast,Protein Foods,119,26.6,0.0,0.6,0.0,0.0,100g
+858,Fried Venison,Protein Foods,133,25.3,0.0,2.7,0.0,0.0,100g
+859,Scrambled Peanut Butter,Snacks & Sweets,212,8.0,6.7,18.0,2.2,3.4,2 tbsp
+860,Crispy Orange,Fruits,52,1.0,12.5,0.2,2.6,10.0,1 medium
+861,Beaten Jeera Rice,Grains & Cereals,201,3.6,41.0,1.8,0.9,0.0,1 cup
+862,Battered Bison (ground),Protein Foods,129,17.7,0.0,6.2,0.0,0.0,100g
+863,Pureed Chana Masala,Protein Foods,214,10.2,30.6,6.1,8.2,2.0,1 bowl
+864,Aromatic Zucchini,Vegetables,33,2.5,6.1,0.6,2.1,5.1,1 medium
+865,Supreme Ice Cream (vanilla),Dairy & Alternatives,133,2.2,15.5,7.0,0.0,13.6,1/2 cup
+866,Tangy Hot Chocolate,Beverages,195,9.2,27.7,6.1,1.0,18.5,1 cup
+867,Organic Swiss Cheese,Dairy & Alternatives,103,7.6,1.4,7.4,0.0,0.9,1 oz
+868,Boiled Coconut (fresh),Fruits,251,2.4,10.6,23.9,6.4,4.5,1 cup
+869,Fried Butter,Dairy & Alternatives,104,0.1,0.0,12.1,0.0,0.0,1 tbsp
+870,Double Mediterranean Plate,Prepared Meals,361,17.1,33.2,19.0,7.6,4.7,1 plate
+871,Braised Grilled Chicken Salad,Prepared Meals,370,37.0,15.9,19.1,4.2,5.3,1 serving
+872,Breaded Protein Bowl,Prepared Meals,338,28.1,32.2,11.3,4.8,3.2,1 bowl
+873,Steamed Cottage Cheese,Protein Foods,167,28.6,6.2,2.4,0.0,6.2,1 cup
+874,Parboiled Rajma,Protein Foods,256,13.8,41.3,3.9,11.8,2.0,1 bowl
+875,Coated Barley (cooked),Grains & Cereals,201,3.7,45.9,0.7,6.2,0.0,1 cup
+876,Roasted Pine Nuts,Nuts & Seeds,200,4.1,3.9,19.9,1.1,1.1,1 oz
+877,Pureed Peas (green),Vegetables,129,9.4,23.1,0.7,9.6,8.8,1 cup
+878,Basted Chicken Quesadilla,Prepared Meals,512,26.7,40.6,25.7,2.1,3.2,1 quesadilla
+879,Premium Protein Shake,Beverages,176,27.5,8.8,3.3,1.1,4.4,12 oz
+880,Shirred Tuna Sandwich,Prepared Meals,329,20.3,30.3,13.5,2.5,4.3,1 sandwich
+881,Vegan Milk Chocolate,Snacks & Sweets,133,1.2,14.8,7.6,0.8,13.0,1 oz
+882,Chewy Duck Breast,Protein Foods,190,22.8,0.0,10.4,0.0,0.0,100g
+883,Beaten Oatmeal,Grains & Cereals,144,5.1,25.3,2.4,3.8,1.0,1 cup      
+884,Shirred Whole Milk,Dairy & Alternatives,142,7.6,11.5,7.6,0.0,11.5,1 cup
+885,Juicy Cauliflower,Vegetables,30,2.4,5.6,0.3,2.4,2.3,1 cup
+886,Stewed Coconut Milk,Dairy & Alternatives,545,5.4,12.9,56.3,5.2,7.9,1 cup
+887,Simmered Sushi Roll (California),Prepared Meals,238,8.4,35.5,6.6,2.8,8.4,6 pieces
+888,Basted Feta Cheese,Dairy & Alternatives,79,4.2,1.3,6.3,0.0,1.1,1 oz
+889,Breaded Hummus,Snacks & Sweets,178,8.6,16.1,10.7,6.5,0.0,1/3 cup
+890,Wrapped Brown Rice (cooked),Grains & Cereals,216,5.0,45.0,1.8,3.5,1.0,1 cup
+891,Stacked Black Beans (cooked),Protein Foods,258,17.1,46.7,1.0,17.1,1.1,1 cup
+892,Juicy Kidney Beans,Protein Foods,225,15.1,40.1,0.9,11.0,1.0,1 cup
+893,Juicy Rye Bread,Grains & Cereals,70,2.3,12.7,1.0,1.6,0.9,1 slice
+894,Rich Pasta (cooked),Grains & Cereals,256,9.4,50.1,1.5,2.9,1.1,1 cup
+895,Spicy Tuna (canned),Protein Foods,107,24.1,0.0,0.7,0.0,0.0,100g
+896,Stacked Corn Tortilla,Grains & Cereals,52,1.4,11.0,0.7,1.5,0.0,1 tortilla
+897,Smooth Sardines,Protein Foods,192,23.1,0.0,10.1,0.0,0.0,100g
+898,Savory Millet (cooked),Grains & Cereals,215,6.3,42.6,1.8,2.4,0.0,1 cup
+899,Scrambled Kale,Vegetables,31,2.7,5.6,0.6,1.2,1.9,1 cup
+900,Classic Flour Tortilla,Grains & Cereals,145,3.7,24.9,3.5,1.5,1.1,1 tortilla
+901,Crunchy Caesar Salad,Prepared Meals,355,24.6,16.4,21.9,2.8,2.8,1 serving
+902,Half Granola,Grains & Cereals,541,11.7,73.4,23.0,6.1,25.2,1 cup
+903,Aromatic Cottage Cheese,Protein Foods,153,26.3,5.7,2.2,0.0,5.7,1 cup
+904,Zesty Whole Milk,Dairy & Alternatives,153,8.2,12.3,8.2,0.0,12.3,1 cup
+905,Smooth Eggs (whole),Protein Foods,69,5.4,0.5,4.8,0.0,0.0,1 large
+906,Gluten-free Bison (ground),Protein Foods,163,22.4,0.0,7.8,0.0,0.0,100g
+907,Double Tuna (canned),Protein Foods,109,24.4,0.0,0.7,0.0,0.0,100g
+908,Smooth Mushrooms,Vegetables,13,1.9,1.7,0.2,0.6,0.9,1 cup
+909,Pureed Peanuts,Nuts & Seeds,159,6.9,4.9,13.8,2.3,1.0,1 oz
+910,Scrambled Swiss Cheese,Dairy & Alternatives,111,8.2,1.6,8.0,0.0,1.0,1 oz
+911,Creamy Almond Milk,Dairy & Alternatives,30,1.0,1.0,2.5,0.5,0.0,1 cup
+912,Blended Dal Makhani,Protein Foods,251,10.8,28.7,10.8,9.0,1.8,1 bowl
+913,Homestyle Kombucha,Beverages,29,0.0,6.7,0.0,0.0,3.8,8 oz
+914,High-protein Cabbage,Vegetables,23,1.3,5.0,0.1,2.3,3.0,1 cup
+915,Triple Lettuce (romaine),Vegetables,8,0.6,1.9,0.1,1.0,1.0,1 cup
+916,Spiced Palak Paneer,Protein Foods,269,15.7,13.5,20.2,4.5,2.2,1 bowl
+917,Layered White Rice (cooked),Grains & Cereals,203,4.2,44.4,0.4,0.6,0.0,1 cup
+918,Organic Dal Makhani,Protein Foods,272,11.7,31.1,11.7,9.7,1.9,1 bowl
+919,Sliced Masala Dosa,Prepared Meals,364,8.3,57.2,10.4,4.2,2.1,1 dosa
+920,Wet Beet,Vegetables,63,2.4,14.1,0.2,4.2,9.8,1 medium
+921,Double Chicken Tikka Masala,Protein Foods,377,27.8,13.9,23.8,3.0,4.0,1 bowl
+922,Mixed Kidney Beans,Protein Foods,217,14.5,38.7,0.9,10.6,1.0,1 cup
+923,Classic Pasta (cooked),Grains & Cereals,228,8.3,44.6,1.3,2.5,1.0,1 cup
+924,"Braised Beef (lean, grilled)",Protein Foods,256,26.6,0.0,15.4,0.0,0.0,100g
+925,Scrambled Almonds,Nuts & Seeds,182,6.7,6.7,15.5,3.9,1.1,1 oz
+926,Scrambled Pear,Fruits,106,0.7,28.4,0.2,5.8,17.9,1 medium
+927,Beaten Veggie Wrap,Prepared Meals,318,11.4,43.1,11.4,6.8,4.5,1 wrap
+928,Parboiled Granola Bar,Snacks & Sweets,173,2.7,26.3,6.4,1.8,10.9,1 bar
+929,Spiced Parmesan,Dairy & Alternatives,130,11.8,1.1,8.6,0.0,0.0,1 oz
+930,Homestyle Corn (sweet),Vegetables,151,5.7,33.2,2.3,4.1,10.3,1 ear
+931,Smooth Plum,Fruits,45,0.7,10.8,0.3,1.4,9.9,1 medium
+932,Diced Yogurt (plain),Dairy & Alternatives,87,4.4,12.2,2.3,0.0,12.2,6 oz
+933,Blanched Lychee,Fruits,63,0.8,15.9,0.4,1.3,14.9,1 cup
+934,Battered Chickpeas (cooked),Protein Foods,307,17.2,51.4,4.8,14.3,9.1,1 cup
+935,Blanched Artichoke,Vegetables,61,4.3,13.3,0.2,7.0,1.0,1 medium
+936,Beaten Walnuts,Nuts & Seeds,188,4.4,4.1,18.8,1.9,1.1,1 oz
+937,Filled Kefir,Dairy & Alternatives,122,7.0,14.1,3.0,0.0,14.1,1 cup
+938,Flavorful Grapes,Fruits,100,1.0,26.0,0.2,1.3,22.1,1 cup
+939,Diced Watermelon,Fruits,48,1.0,12.6,0.2,0.6,9.5,1 cup
+940,Shirred Tofu (firm),Protein Foods,146,17.2,3.1,9.1,2.0,1.1,1/2 block
+941,Hard Apple,Fruits,106,0.5,28.0,0.3,4.9,21.2,1 medium
+942,Whole Coconut (fresh),Fruits,236,2.2,10.0,22.5,6.0,4.2,1 cup
+943,Beaten Mediterranean Plate,Prepared Meals,357,16.9,32.8,18.8,7.5,4.6,1 plate
+944,Steamed Peanuts,Nuts & Seeds,185,8.0,5.8,16.0,2.7,1.1,1 oz
+945,Stewed Goat Cheese,Dairy & Alternatives,73,5.1,0.0,5.8,0.0,0.0,1 oz
+946,Smooth Chia Seeds,Nuts & Seeds,115,3.7,10.1,7.2,9.0,0.0,1 oz
+947,Crunchy Potato Chips,Snacks & Sweets,162,2.1,16.0,10.7,1.4,0.0,1 oz
+948,Sliced Dark Chocolate (70%),Snacks & Sweets,174,2.2,13.3,12.2,3.2,7.2,1 oz
+949,Flavorful Pumpkin Seeds,Nuts & Seeds,136,6.3,4.5,11.8,1.5,0.0,1 oz
+950,Gluten-free Milk Chocolate,Snacks & Sweets,145,1.3,16.2,8.3,0.9,14.2,1 oz
+951,Gluten-free Chana Masala,Protein Foods,191,9.1,27.3,5.5,7.3,1.8,1 bowl
+952,Beaten Protein Shake,Beverages,186,29.1,9.3,3.4,1.2,4.6,12 oz
+953,Chunky Lamb (lean),Protein Foods,251,24.4,0.0,16.6,0.0,0.0,100g
+954,Beaten Potato Chips,Snacks & Sweets,166,2.2,16.3,10.9,1.4,0.0,1 oz
+955,Tender Yogurt (plain),Dairy & Alternatives,93,4.7,13.0,2.4,0.0,13.0,6 oz
+956,Keto Peanut Butter,Snacks & Sweets,213,8.0,6.8,18.2,2.3,3.4,2 tbsp
+957,Vegetarian Guava,Fruits,36,1.4,7.9,0.5,2.9,4.9,1 fruit
+958,Shirred Cornflakes,Grains & Cereals,97,1.8,23.1,0.2,0.7,2.9,1 cup
+959,Mashed Coconut Water,Beverages,41,1.5,8.1,0.4,2.4,5.4,1 cup
+960,Filled Orange,Fruits,59,1.2,14.3,0.2,3.0,11.4,1 medium
+961,Low-fat Guava,Fruits,36,1.4,7.9,0.5,2.9,4.9,1 fruit
+962,Half Feta Cheese,Dairy & Alternatives,83,4.4,1.3,6.6,0.0,1.1,1 oz
+963,Grilled Sweet Potato,Vegetables,117,2.6,27.2,0.1,4.3,7.9,1 medium
+964,Chunky Peanuts,Nuts & Seeds,159,6.9,4.9,13.8,2.3,1.0,1 oz
+965,High-protein Honey,Snacks & Sweets,60,0.1,15.7,0.0,0.0,15.7,1 tbsp
+966,Deluxe Fried Rice,Prepared Meals,341,10.1,45.1,14.0,2.0,3.0,1 cup
+967,Tangy Strawberries,Fruits,46,1.0,11.3,0.5,2.9,6.6,1 cup
+968,Folded Walnuts,Nuts & Seeds,173,4.1,3.8,17.3,1.7,1.0,1 oz
+969,Vegan Yogurt (plain),Dairy & Alternatives,107,5.4,15.0,2.8,0.0,15.0,6 oz
+970,Aromatic Greek Yogurt (plain),Protein Foods,95,16.0,5.6,0.7,0.0,3.7,170g
+971,Spicy Crab Meat,Protein Foods,105,20.5,0.0,1.7,0.0,0.0,100g
+972,Classic Chai Latte,Beverages,110,3.7,15.6,3.7,0.0,13.7,1 cup
+973,Battered Walnuts,Nuts & Seeds,170,4.0,3.7,17.0,1.7,0.9,1 oz
+974,Chewy Macadamia Nuts,Nuts & Seeds,195,2.1,3.8,20.1,2.3,1.0,1 oz
+975,Grilled Dhokla,Snacks & Sweets,182,9.1,29.5,2.3,3.4,5.7,2 pieces
+976,Dry Ricotta Cheese,Dairy & Alternatives,197,16.1,7.0,11.5,0.0,0.0,1/2 cup
+977,Half Pumpkin Seeds,Nuts & Seeds,150,6.9,4.9,12.9,1.7,0.0,1 oz
+978,Quarter Blueberries,Fruits,99,1.3,24.8,0.6,4.2,17.8,1 cup
+979,Paleo Turkey Burger,Prepared Meals,374,29.9,29.9,15.0,2.1,6.4,1 burger
+980,Whole Potato Chips,Snacks & Sweets,154,2.0,15.3,10.2,1.3,0.0,1 oz
+981,Creamy Roasted Chana,Snacks & Sweets,100,5.5,16.4,1.8,4.5,0.9,1/4 cup
+982,Diced Roasted Makhana,Snacks & Sweets,104,2.6,19.0,1.7,3.5,0.0,1 cup
+983,Vegetarian Ricotta Cheese,Dairy & Alternatives,173,14.2,6.1,10.2,0.0,0.0,1/2 cup
+984,Fresh Walnuts,Nuts & Seeds,169,4.0,3.7,16.9,1.7,0.9,1 oz
+985,Blanched Cheddar Cheese,Dairy & Alternatives,129,7.9,0.5,10.5,0.0,0.0,1 oz
+986,Poached Rice Cakes,Snacks & Sweets,34,0.7,6.9,0.3,0.4,0.0,1 cake
+987,Parboiled Radish,Vegetables,18,0.7,3.7,0.1,1.8,1.9,1 cup
+988,Battered Chana Masala,Protein Foods,212,10.1,30.3,6.1,8.1,2.0,1 bowl
+989,Classic Celery,Vegetables,7,0.3,1.0,0.1,0.7,1.0,1 stalk
+990,Seasoned Mediterranean Plate,Prepared Meals,328,15.5,30.2,17.3,6.9,4.3,1 plate
+991,Beaten Bell Pepper (red),Vegetables,54,1.8,10.4,0.4,3.6,7.0,1 medium
+992,Breaded Kombucha,Beverages,26,0.0,5.9,0.0,0.0,3.4,8 oz
+993,Extra Large Macadamia Nuts,Nuts & Seeds,205,2.2,4.0,21.1,2.4,1.0,1 oz
+994,Spiced Cottage Cheese,Protein Foods,186,32.0,6.9,2.6,0.0,6.9,1 cup
+995,Rolled Eggplant,Vegetables,38,0.9,9.7,0.2,2.7,3.3,1 cup
+996,Tossed Bell Pepper (red),Vegetables,54,1.8,10.5,0.5,3.6,7.0,1 medium
+997,Spiced Soy Milk,Dairy & Alternatives,83,7.3,4.1,4.1,0.5,1.0,1 cup
+998,Simmered Swiss Cheese,Dairy & Alternatives,111,8.2,1.6,8.0,0.0,1.0,1 oz
+999,Stewed Chicken Quesadilla,Prepared Meals,469,24.5,37.2,23.5,2.0,3.0,1 quesadilla
+1000,Folded Chicken Noodle Soup,Prepared Meals,146,10.1,16.7,4.2,0.9,2.5,1 bowl
+1001,Beaten Chicken Tikka Masala,Protein Foods,374,27.5,13.8,23.6,3.0,3.9,1 bowl
+1002,Wrapped Apricot,Fruits,15,0.5,3.4,0.1,0.5,2.5,1 fruit
+1003,Sweet White Bread,Grains & Cereals,73,2.1,14.0,0.8,0.6,1.1,1 slice
+1004,Tender Cabbage,Vegetables,21,1.3,4.7,0.1,2.1,2.8,1 cup
+1005,Boiled Veggie Soup,Prepared Meals,106,4.4,15.9,2.7,3.5,5.3,1 bowl

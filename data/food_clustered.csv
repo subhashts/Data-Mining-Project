@@ -1,0 +1,532 @@
+food_name,calories_per_100g,default_serving_g,ciqual_ref,protein_g,carbs_g,fat_g,fiber_g,sugar_g,cluster
+apricot,42.6,10.0,"Abricot, denoyaute, cru",1.01,7.14,0.35,1.8,6.57,0
+pineapple,53.2,10.0,"Ananas, pulpe, cru",0.52,11.0,0.24,1.33,10.4,0
+avocado,155.0,10.0,"Avocat, pulpe, cru",1.61,3.67,13.8,4.0,1.0,0
+banana,90.0,130.0,"Banane, pulpe, crue",0.98,19.6,0.25,1.9,14.8,0
+bergamot,39.1,10.0,"Citron, pulpe, cru",0.84,3.1,0.7,1.2,2.85,0
+blackcurrant,64.6,10.0,"Cassis, cru",1.33,8.03,0.86,5.8,8.03,0
+groundcherry,21.4,10.0,"Tomate cerise, crue",0.8,3.0,0.4,1.3,2.96,0
+cherry,59.6,6.5,"Cerise, denoyautee, crue",1.16,11.6,0.25,1.7,11.6,0
+chili,44.5,10.0,"Piment, cru",1.87,7.7,0.32,1.65,5.3,0
+lemon,39.1,10.0,"Citron, pulpe, cru",0.84,3.1,0.7,1.2,2.85,0
+cedar,39.1,10.0,"Citron, pulpe, cru",0.84,3.1,0.7,1.2,2.85,0
+date,287.0,10.0,"Datte, pulpe et peau, seche",1.81,64.7,0.25,7.3,64.7,5
+strawberry,34.9,10.0,"Fraise, crue",0.65,6.14,0.18,1.5,4.73,0
+wild strawberry,34.9,10.0,"Fraise, crue",0.65,6.14,0.18,1.5,4.73,0
+raspberry,43.7,10.0,"Framboise, crue",1.28,4.26,0.36,5.99,4.26,0
+passion fruit,84.4,10.0,"Fruit de la passion ou maracudja, pulpe et pepins, cru",2.3,9.39,0.7,10.4,9.39,0
+guava,54.9,10.0,"Goyave, pulpe, crue",1.59,7.26,0.73,5.15,7.18,0
+pomegranate,75.9,10.0,"Grenade, pulpe et pepins, crue",1.29,14.2,0.74,2.3,13.7,0
+currant,56.1,10.0,"Groseille, crue",1.33,6.64,0.95,4.25,6.64,0
+kiwi,58.5,10.0,"Kiwi, pulpe et graines, cru",1.2,8.44,0.95,3.5,7.89,0
+mango,64.4,10.0,"Mangue, pulpe, crue",0.62,13.7,0.31,1.7,11.0,0
+melon,33.0,10.0,"Melon cantaloup (par ex.: Charentais, de Cavaillon) pulpe, cru",0.73,6.57,0.2,0.93,6.43,0
+blueberry,57.7,150.0,"Myrtille, crue",0.87,10.6,0.33,2.4,9.96,0
+blackberry,41.1,10.0,"Mure (de ronce), crue",1.32,4.2,0.75,4.8,4.2,0
+orange,47.1,220.0,"Orange, pulpe, crue",1.1,7.92,0.36,2.2,7.92,0
+grapefruit,36.6,400.0,"Pomelo (dit Pamplemousse), pulpe, cru",0.63,6.34,0.2,1.25,5.99,0
+watermelon,34.9,10.0,"Pasteque, pulpe, crue",0.62,7.38,0.13,0.45,6.9,0
+pine nut,695.0,10.0,Pignon de pin,13.7,6.31,65.0,10.0,5.21,3
+espelette pepper,44.5,10.0,"Piment, cru",1.87,7.7,0.32,1.65,5.3,0
+piment de cayenne,376.0,10.0,Poivre de Cayenne ou piment de Cayenne,12.0,29.4,17.3,27.2,10.3,2
+green chile,44.5,10.0,"Piment, cru",1.87,7.7,0.32,1.65,5.3,0
+rhubarb,21.7,10.0,"Rhubarbe, tige, crue",0.78,1.47,0.23,2.47,1.47,0
+tomato,18.4,10.0,"Tomate, crue",0.86,2.26,0.26,1.2,2.25,0
+cherry tomato,21.4,10.0,"Tomate cerise, crue",0.8,3.0,0.4,1.3,2.96,0
+yuzu,39.1,10.0,"Citron, pulpe, cru",0.84,3.1,0.7,1.2,2.85,0
+artichoke,45.7,10.0,"Artichaut, cru",3.1,5.02,0.18,5.4,0.99,0
+asparagus,23.5,10.0,"Asperge, pelee, crue",2.04,2.4,0.21,1.95,1.88,0
+white asparagus,26.3,10.0,"Asperge, blanche ou violette, pelee, crue",2.5,2.5,0.3,1.8,0.0,0
+purple asparagus,26.3,10.0,"Asperge, blanche ou violette, pelee, crue",2.5,2.5,0.3,1.8,0.0,0
+eggplant,21.2,10.0,"Aubergine, crue",1.12,2.39,0.14,2.7,2.39,0
+beet,50.6,10.0,"Betterave rouge, crue",1.74,9.1,0.24,2.55,6.76,0
+chard,12.3,10.0,"Bette ou blette, crue",1.0,0.5,0.5,1.8,0.5,0
+broccoli,35.9,10.0,"Brocoli, cru",3.95,1.68,0.48,2.9,1.68,0
+romanesco broccoli,28.8,10.0,"Chou romanesco ou brocoli a pomme, cru",2.93,2.2,0.4,2.35,2.2,0
+cardoon,13.6,10.0,"Cardon, cru",0.66,1.7,0.1,1.6,1.5,0
+carrot,36.4,10.0,"Carotte, crue",0.77,6.45,0.26,2.7,5.42,0
+curly chicory,22.7,10.0,"Salade ou chicoree frisee, crue",1.48,2.4,0.25,2.45,0.7,0
+white cabbage,28.4,10.0,"Chou blanc, cru",1.25,4.25,0.2,2.3,0.0,0
+chinese cabbage,16.0,10.0,"Chou chinois ou pak-choi ou pe-tsai, cru",1.38,1.65,0.2,1.05,1.18,0
+brussels sprout,50.1,10.0,"Chou de Bruxelles, cru",3.98,5.67,0.4,3.95,2.2,0
+kale,53.5,10.0,"Chou frise, cru",4.33,4.2,1.07,4.9,2.26,0
+col picuda,28.4,10.0,"Chou blanc, cru",1.25,4.25,0.2,2.3,0.0,0
+kohlrabi,25.1,10.0,"Chou-rave, cru",1.79,2.35,0.1,3.6,2.35,0
+red cabbage,29.1,10.0,"Chou rouge, cru",1.34,4.5,0.18,2.05,3.49,0
+cabbage,28.4,10.0,"Chou blanc, cru",1.25,4.25,0.2,2.3,0.0,0
+cauliflower,23.0,10.0,"Chou-fleur, cru",1.77,2.05,0.31,2.13,1.56,0
+purple chive,29.9,10.0,"Ciboule ou Ciboulette, fraiche",2.62,2.1,0.52,3.19,1.75,0
+green chive,29.9,10.0,"Ciboule ou Ciboulette, fraiche",2.62,2.1,0.52,3.19,1.75,0
+lime,32.8,10.0,"Citron vert ou Lime, pulpe, cru",0.66,2.02,0.2,2.8,1.69,0
+pumpkin,29.9,10.0,"Citrouille, pulpe, crue",1.0,6.0,0.1,0.5,2.76,0
+cucumber,11.4,10.0,"Concombre, pulpe, cru",0.58,1.5,0.19,0.7,1.38,0
+butternut squash,25.0,10.0,"Courge doubeurre (butternut), pulpe, crue",1.0,4.03,0.1,2.0,2.2,0
+squash,14.9,10.0,"Courge, crue",1.1,1.6,0.17,1.3,1.6,0
+zucchini,57.3,10.0,"Courgette, puree",2.8,6.5,1.9,1.5,2.3,0
+cress,27.1,10.0,"Cresson alenois, cru",2.55,2.2,0.6,1.35,2.2,0
+crosne,40.4,10.0,"Crosne, surgele, cru",1.4,8.7,0.0,0.0,0.5,0
+celery,32.4,10.0,"Celeri-rave, cru",1.5,4.3,0.2,3.7,3.6,0
+celeriac,32.4,10.0,"Celeri-rave, cru",1.5,4.3,0.2,3.7,3.6,0
+palm heart,35.3,10.0,"Coeur de palmier, appertise, egoutte",2.53,4.03,0.5,2.32,1.5,0
+daikon,11.4,10.0,"Radis rouge, cru",0.76,1.24,0.1,1.1,1.24,0
+edamame,67.3,10.0,"Petits pois, crus",5.84,7.0,0.55,5.5,5.67,0
+endive,20.8,10.0,"Endive, crue",1.1,3.15,0.2,1.0,2.2,0
+red endive,20.8,10.0,"Endive, crue",1.1,3.15,0.2,1.0,2.2,0
+fennel,20.0,10.0,"Fenouil, cru",1.14,2.3,0.2,2.23,2.21,0
+okra,22.4,10.0,"Gombo, fruit, cuit",1.87,2.01,0.21,2.5,2.01,0
+hop,40.7,10.0,Biere brune,0.48,4.1,0.0,0.0,4.1,0
+name,111.0,10.0,"Igname, epluchee, crue",1.53,23.8,0.17,4.1,0.5,0
+kabocha,14.9,10.0,"Courge, crue",1.1,1.6,0.17,1.3,1.6,0
+lettuce,15.1,10.0,"Laitue, crue",1.3,1.33,0.2,1.2,0.73,0
+cassava,157.0,10.0,"Manioc, racine crue",1.31,36.3,0.29,1.8,1.7,0
+mesclun,22.0,10.0,"Mesclun ou salade, melange de jeunes pousses",2.0,2.5,0.0,2.0,0.0,0
+mache,19.2,10.0,"Mache, crue",2.3,0.6,0.4,2.0,0.0,0
+turnip,25.0,10.0,"Navet, cuit",0.9,3.8,0.2,2.2,2.9,0
+welsh onions,39.0,10.0,"Oignon, cru",1.1,6.25,0.62,1.7,4.8,0
+scallion,39.0,10.0,"Oignon, cru",1.1,6.25,0.62,1.7,4.8,0
+red onion,39.0,10.0,"Oignon, cru",1.1,6.25,0.62,1.7,4.8,0
+onion,39.0,80.0,"Oignon, cru",1.1,6.25,0.62,1.7,4.8,0
+pak choi,13.3,10.0,"Chou chinois (pak-choi ou pe-tsai), cuit",1.53,0.75,0.17,1.35,0.75,0
+parsnip,58.3,10.0,"Panais, cru",1.54,10.1,0.4,4.7,4.8,0
+sweet potato,86.3,10.0,"Patate douce, crue",1.51,18.3,0.15,2.87,5.64,0
+caribbean pepper,44.5,10.0,"Piment, cru",1.87,7.7,0.32,1.65,5.3,0
+leek,32.6,10.0,"Poireau, cru",1.59,4.9,0.25,2.27,3.15,0
+potato,126.0,10.0,"Pomme de terre, sautee/poelee",2.33,20.1,3.45,2.53,0.76,0
+red potato,126.0,10.0,"Pomme de terre, sautee/poelee",2.33,20.1,3.45,2.53,0.76,0
+pattypan,14.9,10.0,"Courge, crue",1.1,1.6,0.17,1.3,1.6,0
+radicchio,20.8,10.0,"Endive, crue",1.1,3.15,0.2,1.0,2.2,0
+radish,11.4,10.0,"Radis rouge, cru",0.76,1.24,0.1,1.1,1.24,0
+black radish,20.3,10.0,"Radis noir, cru",0.9,3.1,0.1,1.9,0.0,0
+rocket,27.9,10.0,"Roquette, crue",2.58,2.1,0.66,1.6,2.05,0
+rutabaga,33.8,10.0,"Rutabaga, cru",1.17,5.7,0.13,2.6,4.46,0
+green salad,13.5,50.0,"Salade verte, crue, sans assaisonnement",1.01,1.5,0.1,1.3,0.83,0
+samphire,14.1,10.0,"Salicorne (Salicornia sp.), fraiche",0.67,1.1,0.24,2.46,0.0,0
+salsifi,67.7,10.0,"Salsifis, cuit",2.74,12.3,0.17,3.1,2.9,0
+escarole,14.5,10.0,"Scarole, crue",1.33,0.3,0.2,3.1,0.23,0
+taro,107.0,10.0,"Taro, tubercule, cru",1.5,22.8,0.2,4.1,0.4,0
+jerusalem artichoke,60.7,10.0,"Topinambour, cru",1.94,11.5,0.31,2.1,9.6,0
+shallots,58.7,10.0,"echalote, crue",1.84,8.35,1.43,2.5,3.63,0
+red scallions,58.7,10.0,"echalote, crue",1.84,8.35,1.43,2.5,3.63,0
+spinach,28.7,10.0,"epinard, cru",2.62,2.25,0.5,2.37,0.32,0
+fenugreek,350.0,10.0,"Fenugrec, graine",27.1,33.8,6.41,24.6,8.7,2
+flageolet,106.0,10.0,"Haricot flageolet, cuit",6.75,10.3,1.1,13.8,0.26,0
+tonka bean,78.6,10.0,"Feve, cuite",6.01,10.4,0.45,4.5,1.82,0
+azuki beans,314.0,10.0,"Haricot rouge, sec",22.5,46.1,1.06,15.2,2.1,2
+navy bean,302.0,10.0,"Haricot blanc, sec",19.1,43.9,1.78,16.8,1.92,2
+bambara bean,314.0,10.0,"Haricot rouge, sec",22.5,46.1,1.06,15.2,2.1,2
+lima bean,105.0,10.0,"Haricot de Lima, cru",6.84,15.3,0.86,4.9,1.48,0
+mung bean,334.0,10.0,"Haricot mungo, sec",24.5,47.6,1.42,16.7,0.0,2
+black turtle bean,314.0,10.0,"Haricot rouge, sec",22.5,46.1,1.06,15.2,2.1,2
+pinto bean,314.0,10.0,"Haricot rouge, sec",22.5,46.1,1.06,15.2,2.1,2
+bean dish,32.6,10.0,"Haricot plat, cru",1.93,4.47,0.12,2.97,1.3,0
+kidney bean,314.0,10.0,"Haricot rouge, sec",22.5,46.1,1.06,15.2,2.1,2
+green bean,31.0,10.0,"Haricot vert, cru",1.85,3.85,0.21,2.85,3.03,0
+fava bean,31.0,10.0,"Haricot vert, cru",1.85,3.85,0.21,2.85,3.03,0
+coral lentils,123.0,10.0,"Lentille corail, cuite",10.6,15.0,0.5,8.2,0.26,0
+pardina lentils,103.0,10.0,"Lentille, cuite",8.6,12.2,0.38,7.9,1.8,0
+lens,103.0,10.0,"Lentille, cuite",8.6,12.2,0.38,7.9,1.8,0
+blonde lenses,122.0,10.0,"Lentille blonde, cuite",9.7,16.3,0.7,6.0,0.4,0
+alfalfa,426.0,10.0,"Luzerne, graine",29.7,39.3,12.6,7.9,0.0,1
+pea,67.3,10.0,"Petits pois, crus",5.84,7.0,0.55,5.5,5.67,0
+split pea,344.0,10.0,"Pois casse, sec",22.8,52.0,1.44,15.8,2.75,2
+chick pea,351.0,10.0,"Pois chiche, sec",20.5,47.5,5.85,13.3,6.5,2
+pigeon pea,67.3,10.0,"Petits pois, crus",5.84,7.0,0.55,5.5,5.67,0
+greedy bean,44.8,10.0,"Pois mange-tout ou pois gourmand, cru",3.08,6.2,0.27,2.63,4.0,0
+snow pea,44.8,10.0,"Pois mange-tout ou pois gourmand, cru",3.08,6.2,0.27,2.63,4.0,0
+textured soybeans,432.0,10.0,"Soja, graine entiere",34.5,20.8,19.2,13.0,7.33,1
+green soy,432.0,10.0,"Soja, graine entiere",34.5,20.8,19.2,13.0,7.33,1
+soy,432.0,10.0,"Soja, graine entiere",34.5,20.8,19.2,13.0,7.33,1
+tofu,99.8,10.0,"Tofu, nature",9.91,1.78,5.32,0.65,1.6,0
+boletus,21.6,10.0,"Champignon, tout type, cru",2.34,1.88,0.23,1.72,1.43,0
+mushroom,15.9,0.0,"Champignon de Paris ou champignon de couche, surgele, cru",1.8,0.83,0.25,1.97,0.25,0
+chanterelle,33.1,10.0,"Champignon, chanterelle ou girolle, crue",2.28,2.3,0.78,4.23,1.87,0
+cep,31.6,10.0,"Champignon, cepe, cru",3.13,3.03,0.43,1.93,1.7,0
+enokitake,21.6,10.0,"Champignon, tout type, cru",2.34,1.88,0.23,1.72,1.43,0
+matsutake,21.6,10.0,"Champignon, tout type, cru",2.34,1.88,0.23,1.72,1.43,0
+morel,24.5,10.0,"Champignon, morille, crue",3.16,0.1,0.54,3.35,0.044,0
+pied de mouton,21.6,10.0,"Champignon, tout type, cru",2.34,1.88,0.23,1.72,1.43,0
+pleurote,25.5,10.0,"Champignon, pleurote, crue",3.06,1.5,0.36,2.4,0.71,0
+portobello,21.6,10.0,"Champignon, tout type, cru",2.34,1.88,0.23,1.72,1.43,0
+shiitake,60.9,10.0,"Champignon, lentin comestible ou shiitake, cuit",1.56,12.3,0.22,2.1,3.84,0
+shimeji,21.6,10.0,"Champignon, tout type, cru",2.34,1.88,0.23,1.72,1.43,0
+almond,634.0,10.0,Amande (avec peau),21.1,7.85,53.4,10.2,4.4,1
+peanut,632.0,10.0,"Cacahuete, grillee",22.8,13.9,50.5,8.35,3.13,1
+chestnut,266.0,10.0,Creme de marrons,1.28,63.0,0.67,1.3,0.0,5
+hazelnut,680.0,10.0,Noisette,13.9,6.99,63.0,9.7,4.34,3
+walnut,703.0,10.0,"Noix, fraiche",14.3,11.3,64.3,5.6,0.0,3
+betel nut,709.0,10.0,"Noix, sechee, cerneaux",13.3,6.88,67.3,6.7,3.0,3
+cashew,632.0,10.0,"Noix de cajou, grillee, salee",15.2,26.7,49.5,3.85,8.01,1
+cardamom nut,321.0,10.0,"Cardamome, poudre",10.8,40.5,6.7,28.0,0.0,2
+coconut,690.0,10.0,"Noix de coco, amande, seche",6.62,8.56,66.3,14.0,6.64,3
+macadamia nut,740.0,10.0,Noix de macadamia,7.14,8.35,72.9,8.6,4.57,3
+pecan nut,736.0,10.0,Noix de pecan,9.57,5.27,72.6,8.33,3.64,3
+brazil nut,702.0,10.0,Noix du Bresil,14.8,5.28,66.7,6.4,2.33,3
+pistachio,608.0,10.0,"Pistache, grillee",18.4,18.6,47.4,10.1,7.74,1
+alaria,187.0,10.0,"Wakame atlantique (Alaria esculenta), sechee ou deshydratee",12.3,6.28,1.53,49.5,0.0,4
+dulse,227.0,10.0,"Dulse (Palmaria palmata), sechee ou deshydratee",17.2,22.6,1.33,28.0,0.0,4
+kombu,217.0,10.0,"Kombu breton (Laminaria digitata), sechee ou deshydratee",9.51,25.6,1.13,33.2,0.0,2
+nori,255.0,10.0,"Nori (Porphyra sp.), sechee ou deshydratee",31.5,10.5,1.63,36.3,0.0,4
+spirulina,388.0,10.0,"Spiruline (Spirulina sp.), sechee ou deshydratee",57.5,20.3,7.72,3.6,3.1,1
+wakame,184.0,10.0,"Wakame (Undaria pinnatifida), sechee ou deshydratee",14.1,5.7,2.51,41.4,0.0,4
+amaranth,369.0,10.0,"Amarante, crue",13.5,58.6,7.02,6.7,1.68,5
+chia seeds,454.0,10.0,"Chia, graine, sechee",16.5,7.72,30.7,34.4,0.0,1
+chicory,18.9,10.0,"Chicoree rouge, crue",1.4,1.6,0.1,3.0,1.6,0
+pickle,36.0,10.0,"Cornichon, aigre-doux",1.25,5.0,0.35,1.5,4.0,0
+linseed,506.0,10.0,"Lin, graine",20.2,6.6,36.6,27.3,1.55,1
+sunflower seed,653.0,10.0,"Tournesol, graine",21.3,10.1,55.5,6.4,2.62,1
+fennel seeds,326.0,10.0,"Fenouil, graine",15.7,12.5,14.9,39.8,12.5,2
+poppy seeds,551.0,10.0,"Pavot, graine",19.7,13.7,43.1,14.8,2.99,1
+tapioca,354.0,10.0,"Tapioca ou Perles du Japon, cru",0.19,87.8,0.02,0.9,3.35,5
+dill,48.2,10.0,"Aneth, frais",3.93,3.9,1.1,3.5,1.2,0
+basil,34.2,10.0,"Basilic, frais",3.22,2.55,0.47,3.47,0.37,0
+chervil,37.9,10.0,"Cerfeuil, frais",3.21,3.63,0.6,2.55,0.6,0
+chive,29.9,10.0,"Ciboule ou Ciboulette, fraiche",2.62,2.1,0.52,3.19,1.75,0
+citronella,49.6,10.0,Herbes aromatiques fraiches (aliment moyen),3.55,4.18,0.81,5.7,2.01,0
+cilantro,22.3,10.0,"Coriandre, fraiche",2.13,0.87,0.52,2.8,0.87,0
+tarragon,44.0,10.0,"Estragon, frais",3.8,4.1,0.0,6.2,1.2,0
+aromatic herbs,283.0,10.0,"Herbes de Provence, sechees",11.5,23.0,7.2,40.1,18.5,2
+laurel,353.0,10.0,"Laurier, feuille",7.61,48.6,8.36,26.3,48.6,2
+lavanda,49.6,10.0,Herbes aromatiques fraiches (aliment moyen),3.55,4.18,0.81,5.7,2.01,0
+marjoram,276.0,10.0,"Marjolaine, sechee",12.7,20.3,7.04,40.3,4.09,2
+mint,57.7,10.0,"Menthe, fraiche",3.54,5.3,0.84,7.4,5.3,0
+melissa,49.6,10.0,Herbes aromatiques fraiches (aliment moyen),3.55,4.18,0.81,5.7,2.01,0
+oregano,265.0,10.0,"Origan, seche",9.0,26.4,4.28,42.5,4.09,2
+sorrel,23.4,10.0,"Oseille, crue",1.89,1.6,0.65,1.8,1.54,0
+parsley,42.7,10.0,"Persil, frais",3.63,3.48,0.63,4.3,0.95,0
+rosemary,121.0,10.0,"Romarin, frais",3.31,6.6,5.86,14.1,0.0,0
+savory,264.0,10.0,"Sarriette, sechee",6.73,23.0,5.91,45.7,0.0,2
+sage,320.0,10.0,"Sauge, sechee",10.6,20.4,12.8,40.3,1.71,2
+thyme,107.0,3.0,"Thym, frais",5.56,10.5,1.68,14.0,0.0,0
+verbena,49.6,10.0,Herbes aromatiques fraiches (aliment moyen),3.55,4.18,0.81,5.7,2.01,0
+green anise,340.0,10.0,Epice (aliment moyen),12.1,37.6,9.9,26.0,2.31,2
+anise,340.0,10.0,Epice (aliment moyen),12.1,37.6,9.9,26.0,2.31,2
+juniper berry,340.0,10.0,Epice (aliment moyen),12.1,37.6,9.9,26.0,2.31,2
+coffee,397.0,10.0,"Cafe, moulu",14.4,40.2,15.4,19.8,0.0,2
+cinnamon,243.0,10.0,"Cannelle, poudre",3.87,27.5,1.22,53.1,2.17,2
+cardamom,321.0,10.0,"Cardamome, poudre",10.8,40.5,6.7,28.0,0.0,2
+chaat masala,301.0,10.0,"Curry, poudre",14.5,2.63,14.0,53.2,2.63,4
+five bays,340.0,10.0,Epice (aliment moyen),12.1,37.6,9.9,26.0,2.31,2
+five spices,340.0,10.0,Epice (aliment moyen),12.1,37.6,9.9,26.0,2.31,2
+clove,335.0,10.0,Clou de girofle,5.97,31.6,13.0,33.9,2.38,2
+black cumin,427.0,10.0,"Cumin, graine",17.8,33.7,22.3,10.5,2.25,2
+cumin,427.0,10.0,"Cumin, graine",17.8,33.7,22.3,10.5,2.25,2
+turmeric,291.0,10.0,"Curcuma, poudre",9.68,44.4,3.25,22.7,3.21,2
+curry,301.0,10.0,"Curry, poudre",14.5,2.63,14.0,53.2,2.63,4
+garam masala,301.0,10.0,"Curry, poudre",14.5,2.63,14.0,53.2,2.63,4
+ginger,336.0,10.0,"Gingembre, poudre",9.05,58.3,4.24,14.1,3.39,5
+grounded linen,506.0,10.0,"Lin, graine",20.2,6.6,36.6,27.3,1.55,1
+mace,340.0,10.0,Epice (aliment moyen),12.1,37.6,9.9,26.0,2.31,2
+maniguette,340.0,10.0,Epice (aliment moyen),12.1,37.6,9.9,26.0,2.31,2
+nigella,340.0,10.0,Epice (aliment moyen),12.1,37.6,9.9,26.0,2.31,2
+nutmeg,507.0,10.0,Noix de muscade,5.3,28.5,36.3,20.8,2.99,2
+panch phoran,340.0,10.0,Epice (aliment moyen),12.1,37.6,9.9,26.0,2.31,2
+smoked paprika,319.0,10.0,Paprika,14.1,19.1,12.9,34.9,10.3,2
+poppy,551.0,10.0,"Pavot, graine",19.7,13.7,43.1,14.8,2.99,1
+aleppo pepper,340.0,10.0,Epice (aliment moyen),12.1,37.6,9.9,26.0,2.31,2
+chili pepper,340.0,10.0,Epice (aliment moyen),12.1,37.6,9.9,26.0,2.31,2
+white pepper,310.0,10.0,"Poivre blanc, poudre",11.4,48.3,2.11,26.2,0.0,2
+pink pepper,330.0,10.0,"Poivre noir, poudre",13.3,39.3,7.5,25.9,0.64,2
+green pepper,330.0,10.0,"Poivre noir, poudre",13.3,39.3,7.5,25.9,0.64,2
+pepper,330.0,3.0,"Poivre noir, poudre",13.3,39.3,7.5,25.9,0.64,2
+allspice,348.0,10.0,Quatre epices,6.09,50.5,8.69,21.6,0.0,5
+ras el hanout,340.0,10.0,Epice (aliment moyen),12.1,37.6,9.9,26.0,2.31,2
+saffron,352.0,10.0,Safran,11.4,61.5,5.85,3.9,42.4,5
+celery salt,49.0,10.0,Sel au celeri,1.81,4.14,2.53,1.19,0.0,0
+salt,49.0,3.0,Sel au celeri,1.81,4.14,2.53,1.19,0.0,0
+sumac,340.0,10.0,Epice (aliment moyen),12.1,37.6,9.9,26.0,2.31,2
+sweet vera paprika,319.0,10.0,Paprika,14.1,19.1,12.9,34.9,10.3,2
+sesame,599.0,0.0,"Sesame, graine",17.6,9.81,49.7,14.9,0.3,1
+vanilla,57.7,10.0,"Vanille, extrait aqueux",0.03,14.4,0.0,0.0,14.4,0
+vegetable broth,213.0,10.0,"Bouillon de viande et legumes type pot-au-feu, deshydrate",10.3,17.7,11.1,0.67,2.87,2
+dashi,213.0,10.0,"Bouillon de viande et legumes type pot-au-feu, deshydrate",10.3,17.7,11.1,0.67,2.87,2
+garlic oil,899.0,10.0,Huile vegetale (aliment moyen),0.0,0.0,99.9,0.0,0.0,3
+olive oil,900.0,10.0,Huile d olive vierge extra,0.0,0.0,100.0,0.0,0.0,3
+colza oil,900.0,10.0,Huile de colza,0.0,0.0,100.0,0.0,0.0,3
+corn oil,900.0,10.0,Huile de mais,0.0,0.0,100.0,0.0,0.0,3
+nut oil,900.0,10.0,Huile de noix,0.0,0.0,100.0,0.0,0.0,3
+coconut oil,900.0,10.0,Huile de noix,0.0,0.0,100.0,0.0,0.0,3
+grape seed oil,900.0,10.0,Huile de pepins de raisin,0.0,0.0,100.0,0.0,0.0,3
+soy oil,900.0,10.0,Huile de soja,0.0,0.0,100.0,0.0,0.0,3
+truffle oil,899.0,10.0,Huile vegetale (aliment moyen),0.0,0.0,99.9,0.0,0.0,3
+margarine,726.0,10.0,"Matiere grasse vegetale ou margarine, 80% MG, doux",0.39,0.3,80.4,0.0,0.3,3
+mustard,152.0,10.0,Moutarde,6.92,4.33,11.2,1.0,1.66,0
+pesto,370.0,10.0,"Sauce pesto, preemballee",3.94,6.6,35.4,2.5,3.2,2
+soy sauce,46.2,10.0,"Sauce soja, preemballee",7.08,3.83,0.1,0.86,1.32,0
+tea,0.46,10.0,"The infuse, non sucre",0.1,0.0,0.007,0.0,0.0,0
+tisane,0.87,10.0,"Tisane infusee, non sucree",0.0,0.2,0.008,0.0,0.0,0
+balsamic vinegar,125.0,10.0,Vinaigre balsamique,0.69,25.8,0.6,0.5,19.1,0
+raspberry vinegar,22.6,10.0,Vinaigre,0.04,0.62,0.1,0.0,0.04,0
+rice vinegar,22.6,10.0,Vinaigre,0.04,0.62,0.1,0.0,0.04,0
+white wine vinegar,22.6,10.0,Vinaigre,0.04,0.62,0.1,0.0,0.04,0
+red wine vinegar,22.6,10.0,Vinaigre,0.04,0.62,0.1,0.0,0.04,0
+sherry vinegar,22.6,10.0,Vinaigre,0.04,0.62,0.1,0.0,0.04,0
+vinaigrette,185.0,10.0,Museau de porc vinaigrette,8.22,1.02,16.3,0.55,0.62,0
+oat,378.0,10.0,"Avoine, crue",16.9,55.7,6.9,10.6,1.2,2
+wheat,211.0,10.0,"Ble germe, cru",7.49,41.4,1.27,1.1,0.0,2
+spelled wheat,344.0,10.0,"epeautre, cru",14.6,59.5,2.43,10.7,6.68,5
+bulgur,351.0,10.0,"Boulgour de ble, cru",11.5,66.8,1.71,9.57,0.41,5
+couscous,365.0,10.0,"Couscous (semoule de ble dur roulee precuite a la vapeur), crue",12.0,72.7,1.45,4.33,2.95,5
+whole wheat flour,343.0,10.0,Farine de ble tendre ou froment T110,9.61,68.6,1.5,6.8,1.6,5
+chestnut flour,145.0,10.0,"Chataigne ou Marron, appertise",1.96,28.8,1.4,4.0,3.9,0
+corn flour,361.0,10.0,Farine de mais,6.23,78.1,2.1,2.55,0.64,5
+chick pea flour,359.0,10.0,Farine de pois chiche,22.4,47.0,6.69,10.8,10.9,2
+buckwheat flour,348.0,10.0,Farine de sarrasin,11.5,68.4,2.19,4.2,0.03,5
+rye flour,344.0,10.0,Farine de seigle T85,8.12,70.7,1.37,7.15,0.93,5
+flour,357.0,10.0,Farine de riz,7.62,73.9,2.5,3.3,0.9,5
+fonio,358.0,10.0,"Quinoa, cru",13.2,58.1,6.07,7.0,0.0,5
+frik,323.0,10.0,"Frik (ble dur immature concasse), cru",9.62,55.8,2.25,19.3,0.0,5
+granola,399.0,10.0,Cereales pour petit dejeuner (aliment moyen),7.99,76.3,5.82,4.83,26.3,5
+gurullos,158.0,10.0,"Riz complet, cuit, non sale",3.21,32.6,1.0,2.3,0.2,0
+corn,346.0,10.0,"Mais entier, cru",8.1,67.2,3.7,5.7,1.6,5
+cornstarch,362.0,10.0,Amidon de mais ou fecule de mais,0.43,89.2,0.25,0.8,0.0,5
+muesli,424.0,10.0,Muesli (aliment moyen),7.4,67.9,12.3,6.03,25.8,5
+barley,339.0,10.0,Farine d orge,9.91,64.5,2.3,8.85,0.8,5
+polenta,350.0,10.0,"Polenta ou semoule de mais, precuite, seche",7.88,74.0,1.8,3.2,0.0,5
+mother dough,334.0,10.0,"Seigle entier, cru",9.83,61.0,1.97,15.0,0.98,5
+quinoa,358.0,10.0,"Quinoa, cru",13.2,58.1,6.07,7.0,0.0,5
+wholemeal rice,350.0,10.0,"Riz complet, cru",7.02,71.4,2.8,5.0,0.66,5
+rice,357.0,50.0,Farine de riz,7.62,73.9,2.5,3.3,0.9,5
+buckwheat,348.0,10.0,Farine de sarrasin,11.5,68.4,2.19,4.2,0.03,5
+rye,334.0,10.0,"Seigle entier, cru",9.83,61.0,1.97,15.0,0.98,5
+semolina,352.0,10.0,"Semoule de ble dur, crue",10.9,71.6,1.25,3.37,1.0,5
+bran,279.0,10.0,Son de ble,15.4,23.6,4.35,42.0,2.46,2
+sorghum,349.0,10.0,"Sorgho entier, cru",10.6,65.4,3.46,6.7,2.48,5
+cannelloni,336.0,10.0,"Pates seches standard, crues",11.5,65.8,1.79,3.0,2.12,5
+farfalle,336.0,10.0,"Pates seches standard, crues",11.5,65.8,1.79,3.0,2.12,5
+gnocchi,200.0,10.0,"Gnocchi a la semoule, cru",6.2,37.0,2.6,1.9,9.9,2
+lumaconi,336.0,10.0,"Pates seches standard, crues",11.5,65.8,1.79,3.0,2.12,5
+macaroni,336.0,10.0,"Pates seches standard, crues",11.5,65.8,1.79,3.0,2.12,5
+whole macaroni,128.0,10.0,"Pates seches, au ble complet, cuites, non salees",4.55,23.4,0.9,3.3,0.6,0
+noodles,111.0,10.0,"Nouilles asiatiques cuites, aromatisees",4.78,9.89,4.3,6.3,2.0,0
+penne rigate,336.0,10.0,"Pates seches standard, crues",11.5,65.8,1.79,3.0,2.12,5
+rice pasta,352.0,10.0,"Riz blanc, cru",7.04,78.0,0.91,1.05,0.16,5
+pasta,336.0,10.0,"Pates seches standard, crues",11.5,65.8,1.79,3.0,2.12,5
+wheat pasta,128.0,10.0,"Pates seches, au ble complet, cuites, non salees",4.55,23.4,0.9,3.3,0.6,0
+spaghetti,32.3,50.0,"Courge spaghetti, pulpe, crue",0.64,5.41,0.57,1.5,2.76,0
+vermicelli,365.0,10.0,"Vermicelle de riz, seche",7.44,80.5,1.0,1.2,0.0,5
+baguette,283.0,10.0,"Pain, baguette, courante",8.55,54.2,2.5,2.9,2.7,5
+rusk,417.0,10.0,Biscotte briochee,10.9,69.0,9.28,4.85,9.01,5
+biscuit,260.0,10.0,Biscuit de Savoie,5.9,56.3,0.8,1.5,0.0,5
+blini,260.0,10.0,Blini,5.98,32.7,11.2,2.35,3.14,2
+brik,378.0,10.0,"Feuille de brick, cuite a sec sans matiere grasse",6.16,82.4,1.76,3.0,0.0,5
+brioche,366.0,10.0,Brioche pur beurre,8.0,51.6,14.0,1.1,13.4,2
+breadcrumbs,374.0,10.0,Chapelure,11.6,70.0,3.77,4.5,6.9,5
+croissant,375.0,10.0,"Croissant, sans precision",6.65,40.4,20.0,2.32,8.83,2
+croutons,522.0,10.0,Croutons,9.02,52.9,29.4,3.08,3.69,2
+crêpe,456.0,10.0,Crepe dentelle,6.27,72.1,15.5,1.7,36.7,5
+frangipani,438.0,10.0,"Galette des rois feuilletee, fourree frangipane, et Pithiviers",7.6,33.4,30.0,2.0,18.8,2
+breadstick,433.0,10.0,Gressins,12.7,65.3,11.8,5.16,2.06,5
+leaven,261.0,10.0,"Pain, baguette ou boule, au levain",7.41,53.1,1.3,2.1,2.4,5
+soft bread,262.0,10.0,"Pain de mie, complet",8.51,43.7,4.06,6.23,5.69,2
+bread,259.0,10.0,Pain pita,7.53,53.0,0.92,2.68,2.18,5
+white bread,256.0,10.0,Pain blanc maison (avec farine pour machine a pain),7.81,52.1,0.9,2.6,0.0,5
+wholemeal bread,256.0,10.0,Pain complet ou integral (a la farine T150),10.2,40.8,3.7,7.3,2.9,2
+spelt bread,352.0,10.0,Farine d epeautre (grand epeautre),11.4,64.0,3.0,9.3,1.3,5
+ginger bread,335.0,10.0,Pain d epices,3.38,74.2,2.01,3.21,41.7,5
+pain de campagne,240.0,10.0,Pain de campagne maison (avec farine pour machine a pain),7.98,46.7,0.9,5.1,0.0,2
+rye bread,239.0,10.0,"Pain de seigle, et froment",5.58,46.3,1.24,8.9,1.9,5
+pita,259.0,10.0,Pain pita,7.53,53.0,0.92,2.68,2.18,5
+shortcrust pastry,377.0,10.0,"Pate brisee, crue",5.35,43.6,19.5,1.8,3.77,2
+puff pastry,531.0,10.0,"Pate feuilletee, cuite",7.19,54.1,31.0,1.8,0.3,2
+pastry,404.0,10.0,"Pate sablee, crue",5.3,51.0,19.6,1.2,13.0,2
+pizza dough,240.0,10.0,Pate a pizza crue,7.05,44.2,3.45,2.2,1.4,2
+speculoos,481.0,10.0,Speculoos,5.94,69.0,19.7,1.93,32.6,5
+tortilla,495.0,10.0,Chips de mais ou tortilla chips,6.56,59.5,24.7,4.19,2.62,5
+peanut butter,648.0,10.0,Beurre de cacahuete ou Pate d arachide,22.2,16.0,52.5,5.0,10.5,1
+soy crème,153.0,10.0,"Preparation culinaire a base de soja, type ""creme de soja""",3.25,2.03,14.7,0.0,1.6,0
+almond milk,22.5,10.0,Boisson a l amande,0.6,1.45,1.5,0.4,1.03,0
+oat milk,42.6,10.0,"Boisson a base d avoine, nature",0.46,7.8,1.1,0.5,5.0,0
+coconut milk,188.0,10.0,Lait de coco ou Creme de coco,1.77,3.4,18.4,0.57,2.1,0
+soy milk,37.1,10.0,"Boisson au soja, nature",3.31,0.7,2.07,0.6,0.4,0
+agave,318.0,10.0,Sirop d agave,0.5,78.1,0.5,0.0,70.2,5
+cocoa,572.0,10.0,"Chocolat noir a 70% cacao minimum, extra, degustation, tablette",8.44,35.0,41.6,11.9,27.6,2
+brown sugar,389.0,10.0,Sucre roux,0.12,97.1,0.0,0.0,95.5,5
+milk chocolate,611.0,10.0,Chocolat au lait fourre,4.8,45.5,45.0,2.3,44.5,2
+white chocolate,563.0,10.0,"Chocolat blanc, tablette",6.16,57.1,34.2,1.0,56.0,2
+chocolate,611.0,10.0,Chocolat au lait fourre,4.8,45.5,45.0,2.3,44.5,2
+chestnut cream,266.0,10.0,Creme de marrons,1.28,63.0,0.67,1.3,0.0,5
+honey,327.0,0.0,Miel,0.52,81.3,0.0,0.0,79.8,5
+nougat,511.0,10.0,Nougat ou touron,8.25,62.5,25.2,0.7,58.0,5
+praline,565.0,10.0,"Chocolat noir aux fruits secs (noisettes, amandes, raisins, praline), tablette",7.72,42.3,38.4,9.41,36.3,2
+almond paste,467.0,10.0,"Pate d amande, preemballee",7.19,58.1,20.6,7.2,56.6,5
+licorice,340.0,10.0,Epice (aliment moyen),12.1,37.6,9.9,26.0,2.31,2
+maple syrup,269.0,10.0,Sirop d erable,0.04,67.1,0.06,0.0,62.6,5
+coconut sugar,399.0,10.0,Sucre blanc,0.0,99.7,0.0,0.0,99.7,5
+icing sugar,354.0,10.0,Biscuit moelleux fourre a l orange et enrobe de sucre glace,4.25,79.3,1.92,1.0,52.9,5
+vanilla sugar,398.0,10.0,Sucre vanille,0.1,98.6,0.33,0.37,97.2,5
+sugar,399.0,15.0,Sucre blanc,0.0,99.7,0.0,0.0,99.7,5
+armagnac,228.0,10.0,"Eau de vie de vin, type armagnac, cognac",0.0,1.0,0.0,0.0,0.0,0
+beaujolais,67.3,10.0,Vin rouge 10 degree,0.2,0.0,0.0,0.0,0.0,0
+beer,40.7,10.0,Biere brune,0.48,4.1,0.0,0.0,4.1,0
+calvados,313.0,10.0,"Tarte normande aux pommes (garniture farine, oeufs, creme, sucre, calvados)",4.44,38.7,15.0,2.5,25.8,2
+champagne,81.7,10.0,Champagne,0.3,2.81,0.0,0.0,1.4,0
+cognac,228.0,10.0,"Eau de vie de vin, type armagnac, cognac",0.0,1.0,0.0,0.0,0.0,0
+gin,265.0,10.0,Gin,0.0,0.0,0.0,0.0,0.0,0
+grand marnier,228.0,10.0,"Eau de vie de vin, type armagnac, cognac",0.0,1.0,0.0,0.0,0.0,0
+kirsch,228.0,10.0,"Eau de vie de vin, type armagnac, cognac",0.0,1.0,0.0,0.0,0.0,0
+noilly prat,228.0,10.0,"Eau de vie de vin, type armagnac, cognac",0.0,1.0,0.0,0.0,0.0,0
+pastis,274.0,10.0,Pastis,0.0,2.91,0.0,0.0,0.0,0
+porto,228.0,10.0,"Eau de vie de vin, type armagnac, cognac",0.0,1.0,0.0,0.0,0.0,0
+rum,248.0,10.0,Rhum,0.0,0.031,0.0,0.0,0.0,0
+rose,71.5,10.0,Vin rose 11 degree,0.2,1.4,0.0,0.0,0.0,0
+white wine,77.7,10.0,Vin blanc 11 degree,0.07,2.58,0.0,0.0,1.68,0
+madeira wine,67.3,10.0,Vin rouge 10 degree,0.2,0.0,0.0,0.0,0.0,0
+red wine,67.3,10.0,Vin rouge 10 degree,0.2,0.0,0.0,0.0,0.0,0
+vodka,237.0,10.0,Vodka,0.0,0.69,0.0,0.0,0.0,0
+whisky,249.0,10.0,Whisky,0.0,1.57,0.0,0.0,0.1,0
+buttermilk,295.0,10.0,"Creme de lait, 30% MG, epaisse, rayon frais",2.47,2.19,30.5,0.0,2.19,0
+salted butter,755.0,10.0,"Beurre a 82% MG, doux, tendre",0.7,0.5,83.4,0.0,0.0,3
+butter,744.0,10.0,"Beurre a 82% MG, doux",0.75,0.68,82.0,0.0,0.5,3
+whipped cream,350.0,10.0,Chou a la creme chantilly,4.63,22.9,26.4,1.0,8.9,2
+sour cream,137.0,10.0,Creme patissiere,3.79,22.3,3.6,0.0,16.7,0
+concentrated milk,323.0,10.0,"Lait concentre sucre, entier",7.7,55.6,7.87,0.0,55.6,5
+milk,65.1,10.0,"Lait entier, UHT",3.32,4.85,3.63,0.0,4.2,0
+beaufort,410.0,10.0,Beaufort,26.6,0.0,34.0,0.0,0.0,1
+brie,297.0,10.0,"Brie, sans precision",17.3,0.0,25.5,0.0,0.0,1
+brillat savarin,348.0,10.0,Fromage (aliment moyen),22.2,0.41,27.6,0.0,0.34,1
+camembert,267.0,10.0,Camembert au lait cru,20.7,0.0,20.3,0.0,0.2,4
+cantal,371.0,10.0,Cantal entre-deux,26.5,0.0,29.7,0.0,0.0,1
+cheddar,399.0,10.0,Cheddar,24.0,0.0,33.8,0.0,0.0,1
+emmental,384.0,10.0,Emmental ou emmenthal,28.2,0.0,30.2,0.0,0.17,1
+cottage cheese,348.0,10.0,Fromage (aliment moyen),22.2,0.41,27.6,0.0,0.34,1
+cream cheese,348.0,10.0,Fromage (aliment moyen),22.2,0.41,27.6,0.0,0.34,1
+hard cheese,384.0,10.0,Emmental ou emmenthal,28.2,0.0,30.2,0.0,0.17,1
+soft paste cheese,304.0,10.0,Fromage a pate molle double creme environ 30% MG,10.2,0.0,29.4,0.0,0.0,1
+blue cheese,358.0,10.0,Roquefort,19.6,0.0,30.9,0.0,0.0,1
+goat cheese,440.0,10.0,Fromage de chevre sec,30.5,0.0,35.6,0.0,0.0,1
+fermented cheese,348.0,10.0,Fromage (aliment moyen),22.2,0.41,27.6,0.0,0.34,1
+grated cheese,384.0,10.0,Emmental ou emmenthal,28.2,0.0,30.2,0.0,0.17,1
+vegan cheese,348.0,10.0,Fromage (aliment moyen),22.2,0.41,27.6,0.0,0.34,1
+gorgonzola,312.0,10.0,Gorgonzola,19.0,0.0,26.4,0.0,0.3,1
+gouda,374.0,10.0,Gouda,23.2,0.0,31.5,0.0,0.25,1
+maroilles,338.0,10.0,Maroilles laitier,22.3,0.0,27.8,0.0,0.0,1
+parmesan,429.0,10.0,Parmesan,34.5,0.0,32.7,0.0,0.17,1
+pecorino romano,348.0,10.0,Fromage (aliment moyen),22.2,0.41,27.6,0.0,0.34,1
+raclette,345.0,10.0,Raclette (fromage),24.6,0.0,27.6,0.0,0.0,1
+reblochon,326.0,10.0,Reblochon,20.4,0.0,27.4,0.0,0.0,1
+roquefort,358.0,10.0,Roquefort,19.6,0.0,30.9,0.0,0.0,1
+st moret,348.0,10.0,Fromage (aliment moyen),22.2,0.41,27.6,0.0,0.34,1
+tomme,356.0,10.0,Tomme ou tome de vache,23.9,0.0,29.2,0.0,0.25,1
+egg,134.0,10.0,"Oeuf, dur",13.5,0.52,8.62,0.0,0.52,4
+anchovy,129.0,10.0,"Anchois commun, cru",18.6,0.0,6.07,0.0,0.0,4
+eel,232.0,10.0,"Anguille, crue",16.1,0.0,18.6,0.0,0.0,4
+sea bass,158.0,10.0,"Rouget-barbet de roche, cru",18.4,0.0,9.37,0.0,0.0,4
+burbot,67.2,10.0,"Lotte ou baudroie, crue",15.1,0.0,0.74,0.2,0.0,4
+bonito,161.0,10.0,"Bonite, crue",22.3,0.0,8.01,0.0,0.0,4
+pike,83.7,10.0,"Brochet, cru",18.8,0.0,0.94,0.0,0.0,4
+cod,77.6,10.0,"Cabillaud, cru",18.1,0.0,0.57,0.2,0.0,4
+carp,114.0,10.0,"Carpe, crue, elevage",17.7,0.0,4.76,0.0,0.0,4
+caviar,254.0,10.0,"Caviar, semi-conserve",25.0,0.0,17.1,0.0,0.0,4
+conger,115.0,10.0,"Congre, cru",18.3,0.0,4.6,0.0,0.0,4
+bream,130.0,10.0,"Dorade grise, ou daurade grise, ou griset, crue",20.5,0.0,5.27,1.0,0.0,4
+swordfish,130.0,10.0,"Espadon, cru",18.9,0.0,5.97,0.0,0.0,4
+sturgeon,123.0,10.0,"Esturgeon, cru",17.7,0.0,5.84,0.0,0.0,4
+halibut,96.5,10.0,"Fletan de l Atlantique ou fletan blanc, cru",21.2,0.0,1.31,0.0,0.0,4
+gurnard,94.0,10.0,"Grondin, cru",19.0,0.0,2.0,0.0,0.0,4
+herring,176.0,10.0,"Hareng, cru",17.7,0.0,11.7,0.0,0.0,4
+pollack,82.5,10.0,"Lieu noir, cru",18.8,0.0,0.8,0.0,0.0,4
+plaice,80.8,10.0,"Limande, crue",18.3,0.0,0.85,0.0,0.0,4
+blue ling,79.6,10.0,"Lingue bleue ou Lingue, crue",18.9,0.0,0.44,0.0,0.0,4
+croaker,111.0,10.0,"Hareng maigre, cru",18.3,0.0,4.22,0.0,0.0,4
+mackerel,194.0,10.0,"Maquereau, cru",18.1,0.0,13.5,0.0,0.0,4
+marlin,130.0,10.0,"Espadon, cru",18.9,0.0,5.97,0.0,0.0,4
+frigate tuna,144.0,10.0,"Thon, cru",24.0,0.0,5.38,0.0,0.0,4
+whiting,79.3,10.0,"Merlan, cru",18.8,0.0,0.47,0.0,0.0,4
+hake,82.6,10.0,"Merlu, cru",17.6,0.0,1.35,0.0,0.0,4
+grouper,82.3,10.0,"Merou, cru",18.6,0.0,0.86,0.0,0.0,4
+arctic char,103.0,10.0,"Omble chevalier, cru",19.8,0.0,2.7,0.0,0.0,4
+panga,65.2,10.0,"Pangasius ou Poisson-chat, cru",13.5,0.0,1.27,0.0,0.0,4
+perch,82.2,10.0,"Perche, crue",17.9,0.0,1.19,0.0,0.0,4
+fish,275.0,10.0,Accra de poisson,12.4,15.1,17.6,3.0,2.55,2
+ray,89.9,10.0,"Raie, crue",21.4,0.0,0.47,0.0,0.0,4
+scorpion fish,87.6,10.0,"Rascasse, crue",18.9,0.0,1.33,0.0,0.0,4
+shark,109.0,10.0,"Requin, cru",20.8,0.0,2.91,0.0,0.0,4
+red mullet,158.0,10.0,"Rouget-barbet de roche, cru",18.4,0.0,9.37,0.0,0.0,4
+redhead,97.8,10.0,"Roussette ou petite roussette ou saumonette, crue",23.3,0.0,0.5,0.0,0.0,4
+sea dog,97.8,10.0,"Roussette ou petite roussette ou saumonette, crue",23.3,0.0,0.5,0.0,0.0,4
+black sword,125.0,10.0,"Sabre, cru",18.0,0.0,5.9,0.0,0.0,4
+saint pierre,86.7,10.0,"Saint-Pierre, cru",19.9,0.0,0.8,0.0,0.0,4
+zander,82.9,10.0,"Sandre, cru",18.3,0.0,1.08,0.0,0.0,4
+sardine,163.0,10.0,"Sardine, crue",19.5,0.0,9.48,0.0,0.0,4
+salmon,178.0,10.0,Saumon fume,22.0,0.91,9.49,0.25,0.0,4
+smoker salmon,178.0,10.0,Saumon fume,22.0,0.91,9.49,0.25,0.0,4
+sole,77.3,10.0,"Sole, crue",18.0,0.0,0.6,0.0,0.0,4
+sprat,186.0,10.0,"Sprat, cru",19.8,0.0,11.9,0.0,0.0,4
+red fish,90.1,10.0,"Grand sebaste, ou dorade sebaste, ou daurade sebaste, cru",18.6,0.0,1.73,0.0,0.0,4
+tarama,534.0,10.0,"Tarama, preemballe",6.75,3.19,54.8,0.74,0.75,3
+tuna,144.0,10.0,"Thon, cru",24.0,0.0,5.38,0.0,0.0,4
+tilapia,91.6,10.0,"Tilapia, cru",18.1,0.0,2.13,0.0,0.0,4
+trout,111.0,10.0,"Truite de mer, crue",19.6,0.0,3.63,0.0,0.0,4
+smoked trout,111.0,10.0,"Truite de mer, crue",19.6,0.0,3.63,0.0,0.0,4
+haddock,72.3,10.0,"eglefin, cru",17.3,0.0,0.35,0.0,0.0,4
+smelt,85.4,10.0,"eperlan, cru",17.5,0.0,1.7,0.0,0.0,4
+lump egg,111.0,10.0,"Oeufs de lompe, semi-conserve",10.4,1.0,7.27,0.0,0.0,4
+salmon eggs,224.0,10.0,"Oeufs de saumon, semi-conserve",30.8,1.5,10.5,0.0,0.2,4
+woodcock,126.0,10.0,"Caille, viande, crue",22.5,0.5,3.81,0.0,0.5,4
+quail,126.0,10.0,"Caille, viande, crue",22.5,0.5,3.81,0.0,0.5,4
+duck,395.0,10.0,Mousse de canard,10.1,7.07,36.1,0.45,2.05,1
+capon,183.0,10.0,"Chapon, viande et peau, cru",21.8,0.0,10.6,0.0,0.0,4
+cock,142.0,10.0,"Oeuf, a la coque",12.2,1.08,9.82,0.0,0.77,4
+turkey,123.0,10.0,"Foie, dinde, cru",18.3,0.0,5.5,0.0,0.0,4
+pheasant,127.0,10.0,"Faisan, viande, cru",23.3,0.0,3.78,0.0,0.0,4
+thrush,126.0,10.0,"Caille, viande, crue",22.5,0.5,3.81,0.0,0.5,4
+goose,129.0,10.0,"Foie, oie, cru",16.3,6.34,4.29,0.0,0.0,4
+partridge,165.0,10.0,"Volaille, cuite (aliment moyen)",27.1,1.0,5.82,0.0014,0.044,4
+pigeon,222.0,10.0,"Pigeon, cru",18.9,0.7,16.0,0.0,0.4,4
+guinea fowl,143.0,10.0,"Pintade, crue",22.8,0.0,5.75,0.0,0.0,4
+chicken,135.0,10.0,"Poulet fermier, viande et peau, cru",21.5,0.2,5.4,0.0,0.2,4
+poultry,165.0,10.0,"Volaille, cuite (aliment moyen)",27.1,1.0,5.82,0.0014,0.044,4
+sea almonds,109.0,10.0,Fruits de mer (aliment moyen),18.9,4.46,1.75,0.001,0.054,4
+periwinckle,109.0,10.0,Fruits de mer (aliment moyen),18.9,4.46,1.75,0.001,0.054,4
+whelk,131.0,10.0,"Bulot ou Buccin, cru",23.8,7.61,0.57,0.0,0.0,4
+squid,77.0,10.0,"Calmar ou calamar ou encornet, cru",14.4,2.17,1.19,0.0,0.0,4
+conchas,558.0,10.0,Bouchee chocolat fourrage fruits a coques et/ou praline,9.1,51.5,34.7,2.1,46.2,2
+scallop,83.6,10.0,"Coquille Saint-Jacques, noix, crue",17.9,1.15,0.84,0.0,0.0,4
+sea knife,109.0,10.0,Fruits de mer (aliment moyen),18.9,4.46,1.75,0.001,0.054,4
+crab,124.0,10.0,"Crabe ou Tourteau, bouilli/cuit a l eau",19.5,1.79,4.29,0.0,0.0,4
+shrimp,92.3,10.0,"Crevette rose, crue",21.9,0.0,0.53,0.0,0.0,4
+crepidula,109.0,10.0,Fruits de mer (aliment moyen),18.9,4.46,1.75,0.001,0.054,4
+snail,77.9,10.0,"Escargot, cru",16.1,1.29,0.92,0.0,0.0,4
+lobster,85.5,10.0,"Homard, cru",17.9,0.94,1.15,0.0,0.0,4
+oyster,67.2,10.0,"Huitre, sans precision, crue",8.64,3.86,1.91,0.0,0.0,0
+mussel,71.8,10.0,"Moule commune, crue",11.2,2.69,1.82,0.0,0.0,4
+abalon,99.6,10.0,"Ormeau, cru",14.4,8.69,0.83,0.0,0.0,4
+sea urchin,109.0,10.0,Fruits de mer (aliment moyen),18.9,4.46,1.75,0.001,0.054,4
+clam,80.5,10.0,"Clam, Praire ou Palourde, cru",11.5,2.66,2.65,0.0,0.0,4
+limpet,109.0,10.0,Fruits de mer (aliment moyen),18.9,4.46,1.75,0.001,0.054,4
+octopus,60.1,10.0,"Poulpe, cru",12.9,0.97,0.5,0.0,0.0,4
+white scallop,88.7,10.0,"Petoncle ou Peigne du Perou, noix, crue",17.5,3.1,0.7,0.0,0.0,4
+black scallop,88.7,10.0,"Petoncle ou Peigne du Perou, noix, crue",17.5,3.1,0.7,0.0,0.0,4
+cuttlefish,76.3,10.0,"Seiche, crue",16.2,0.51,1.05,0.0,0.0,4
+surimi,149.0,10.0,"Surimi, fourre au fromage",6.6,9.24,9.3,1.0,2.8,0
+telline,109.0,10.0,Fruits de mer (aliment moyen),18.9,4.46,1.75,0.001,0.054,4
+crayfish,68.3,10.0,"ecrevisse, crue",14.8,0.81,0.64,0.0,0.0,4
+lamb,131.0,10.0,"Ris, agneau, cru",14.6,2.35,7.04,0.0,0.0,4
+chitterlings,227.0,10.0,"Andouillette, crue",18.8,1.0,16.3,0.71,0.5,4
+bacon,118.0,10.0,Filet de bacon,23.1,0.7,2.6,0.0,0.2,4
+white sausage,244.0,10.0,"Boudin blanc truffe, cru",11.3,9.01,17.8,1.4,1.7,4
+bresaola,175.0,10.0,Bresaola,31.6,2.35,4.3,0.0,0.0,4
+beef,240.0,10.0,"Boeuf, braise",32.1,0.0,12.4,0.0,0.0,4
+goat,137.0,10.0,"Mouton, viande, crue",20.6,0.0,6.11,0.0,0.0,4
+ciervo,113.0,10.0,"Cerf, cru",23.7,0.0,2.04,0.0,0.0,4
+chipolata,253.0,10.0,"Chipolata, crue",15.8,1.0,20.6,0.4,0.32,4
+coppa,284.0,10.0,Coppa,25.0,1.0,20.0,0.0,0.5,1
+liver,129.0,10.0,"Foie, oie, cru",16.3,6.34,4.29,0.0,0.0,4
+frog,70.0,10.0,"Grenouille, cuisse, crue",16.2,0.66,0.28,0.0,0.0,4
+ham,225.0,10.0,Jambon cru,25.9,0.76,13.2,0.0,0.75,4
+rabbit,255.0,10.0,Pate de lapin,16.3,2.0,20.2,0.0,0.0,4
+hare,111.0,10.0,"Lievre, viande crue",21.6,0.0,2.67,0.0,0.0,4
+lomo,242.0,10.0,Charcuterie (aliment moyen),19.6,1.91,17.3,0.33,0.89,4
+merguez,316.0,10.0,"Merguez, crue",13.5,2.5,28.0,0.0,2.0,1
+mortad,301.0,10.0,Mortadelle,15.0,0.27,26.7,0.0,0.0,1
+sheep,137.0,10.0,"Mouton, viande, crue",20.6,0.0,6.11,0.0,0.0,4
+bone marrow,183.0,10.0,Viande cuite (aliment moyen),26.8,0.53,8.16,0.008,0.023,4
+pork,153.0,10.0,"Porc, roti, cru",22.3,0.5,6.86,0.0,0.0,4
+rosette,380.0,10.0,Rosette ou Fuseau,24.2,1.79,30.7,0.0,1.46,1
+lard,896.0,10.0,Saindoux,0.0,0.0,99.5,0.0,0.0,3
+sausage,451.0,10.0,Saucisse seche,27.3,1.7,37.1,0.59,1.21,1
+steak,130.0,10.0,"Boeuf, steak hache 5% MG, cru",21.9,0.3,4.59,0.0,0.0,4
+tripe,81.5,10.0,"Tripes, boeuf, crues",12.1,0.0,3.69,0.0,0.0,4
+veal,101.0,10.0,"Ris, veau, cru",17.4,1.17,3.02,0.0,0.0,4
+white meat,175.0,10.0,"Viande blanche, cuite (aliment moyen)",27.5,0.76,6.84,0.00099,0.03,4
+red meat,194.0,10.0,"Viande rouge, cuite (aliment moyen)",26.1,0.028,10.0,0.0,0.0,4

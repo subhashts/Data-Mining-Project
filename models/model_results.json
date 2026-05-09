@@ -1,0 +1,1 @@
+{"Linear Regression": {"mae": 334.82, "r2": 0.6921}, "Decision Tree": {"mae": 127.25, "r2": 0.9341}, "Random Forest": {"mae": 78.93, "r2": 0.9727}}
